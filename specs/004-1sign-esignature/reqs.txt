@@ -1,0 +1,10 @@
+# Baseline Yêu cầu đã khóa — Spec 004 (1Sign Ký số & Hợp đồng Điện tử)
+# Locked: 2026-12-07 | Q-01=Standalone 'sign' Module | Q-02=Hybrid Canvas/Image+OTP+SHA256 & Optional Cloud CA | Q-03=Internal Employees Only | Q-04=Auto-sync 1CRM/1HRM & Auto-run
+
+REQ-001 | 1Sign UI & Routing | Module độc lập 'sign' (1Sign) trên thanh menu chính + backfill DB cũ; phân loại tab Cần tôi ký, Chờ người khác, Hoàn tất, Từ chối, Tất cả + badge đếm việc cần ký.
+REQ-002 | Trình ký & Luồng ký | Tạo hồ sơ trình ký (upload PDF/DOCX qua /api/upload, nhập nội dung, hoặc liên kết CrmContract/HrContract), thiết lập luồng ký tuần tự hoặc song song cho nhân viên trong danh bạ (Ký nháy / Duyệt / Ký chính / Đóng dấu).
+REQ-003 | Ký Canvas, Ảnh & OTP | Vẽ chữ ký tay Canvas hoặc tải ảnh chữ ký/con dấu; bắt buộc cấp & xác thực mã OTP 6 số phía server (hết hạn 5 phút) trước khi chốt chữ ký; chặn sai người/sai lượt.
+REQ-004 | Niêm phong SHA-256 & Audit Trail | Tự động tính SHA-256 documentHash + HMAC sealSignature khi ký; khóa chỉnh sửa khi hoàn tất ('completed'); cung cấp Biên bản Chứng thực Ký số (Audit Certificate) kèm nút In.
+REQ-005 | Cloud CA Config & Security | Quản trị Cloud CA (VNPT SmartCA/Viettel/BKAV/FPT) phía server trong /admin (/api/admin/ca-config, che secret); không lộ secret/OTP thô qua /api/state hay bảng preview.
+REQ-006 | Thảo luận & Từ chối | Hỗ trợ thảo luận trực tiếp trên hồ sơ ký; từ chối ký bắt buộc có lý do, chuyển hồ sơ sang 'rejected' và ghi lịch sử chứng thực.
+REQ-007 | Liên thông 1CRM/1HRM & SQLite | Tự động cập nhật trạng thái hiệu lực CrmContract/HrContract khi hồ sơ ký hoàn tất; lưu SQLite WAL ('signDocuments', 'caConfig') + /api/sync/sign + SSE + Audit Log.

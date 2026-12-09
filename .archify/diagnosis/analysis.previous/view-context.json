@@ -1,0 +1,551 @@
+{
+  "schema_version": 1,
+  "mode": "diagram",
+  "ir": {
+    "schema_version": 1,
+    "diagram_type": "architecture",
+    "meta": {
+      "title": "Kiến trúc Hệ thống 1Tech Workplace",
+      "output": "docs/architecture/1tech-architecture.html",
+      "quality_profile": "showcase",
+      "repository": {
+        "url": "https://github.com/emasiIT/2office-workplace.git",
+        "provider": "github",
+        "revision": "e8c62860f33ca7757b9a8200e03da032272bb8e3",
+        "link_mode": "web"
+      },
+      "views": [
+        {
+          "id": "access",
+          "label": "Truy cập & Tunnel",
+          "focus": [
+            "users",
+            "mobile",
+            "tunnel",
+            "web_spa",
+            "api_server"
+          ],
+          "note": "Người dùng kết nối qua Cloudflare Tunnel, LAN hoặc app Capacitor."
+        },
+        {
+          "id": "auth",
+          "label": "Xác thực & Quản trị",
+          "focus": [
+            "web_spa",
+            "admin_portal",
+            "api_server",
+            "auth_gate",
+            "sqlite_db"
+          ],
+          "note": "Kiểm tra bảo trì, token HMAC và truy cập cổng /admin."
+        },
+        {
+          "id": "state-sync",
+          "label": "Đồng bộ SQLite WAL",
+          "focus": [
+            "web_spa",
+            "modules",
+            "api_server",
+            "sqlite_db"
+          ],
+          "note": "Đọc/ghi 22 bảng nghiệp vụ xuống data/oneoffice.db."
+        },
+        {
+          "id": "realtime",
+          "label": "1Chat SSE & WebSocket",
+          "focus": [
+            "modules",
+            "web_spa",
+            "realtime_hub",
+            "sqlite_db"
+          ],
+          "note": "Phát sự kiện db-updated/tin nhắn qua SSE và âm thanh qua WebSocket."
+        }
+      ],
+      "locale": "en"
+    },
+    "components": [
+      {
+        "id": "users",
+        "type": "external",
+        "label": "Nhân viên & IT Admin",
+        "sublabel": "Trình duyệt Desktop / 4G",
+        "icon": "person",
+        "pos": [
+          40,
+          60
+        ],
+        "size": [
+          180,
+          60
+        ]
+      },
+      {
+        "id": "mobile",
+        "type": "frontend",
+        "label": "App Android & iOS",
+        "sublabel": "Capacitor 8 + Native Notify",
+        "pos": [
+          40,
+          210
+        ],
+        "size": [
+          180,
+          60
+        ],
+        "sources": [
+          {
+            "path": "capacitor.config.ts",
+            "line": 3,
+            "end_line": 20,
+            "label": "Capacitor config"
+          },
+          {
+            "path": "android/app/src/main/java/vn/oneoffice/workplace/MainActivity.java",
+            "line": 26,
+            "end_line": 81,
+            "label": "Android bridge"
+          }
+        ]
+      },
+      {
+        "id": "tunnel",
+        "type": "cloud",
+        "label": "Cloudflare Tunnel & LAN",
+        "sublabel": "2office.dpdns.org / :80",
+        "pos": [
+          290,
+          135
+        ],
+        "size": [
+          205,
+          60
+        ],
+        "sources": [
+          {
+            "path": "src/utils/apiClient.ts",
+            "line": 4,
+            "end_line": 11,
+            "label": "Configured endpoints"
+          },
+          {
+            "path": "server/index.mjs",
+            "line": 789,
+            "end_line": 811,
+            "label": "Ports 6060 & 80"
+          }
+        ]
+      },
+      {
+        "id": "web_spa",
+        "type": "frontend",
+        "label": "1Tech Web SPA",
+        "sublabel": "React 19 + AppContext",
+        "explanation": "Ứng dụng một trang điều phối trạng thái dùng chung và định tuyến giữa không gian nhân viên với cổng /admin.",
+        "pos": [
+          635,
+          60
+        ],
+        "size": [
+          190,
+          60
+        ],
+        "sources": [
+          {
+            "path": "src/App.tsx",
+            "line": 29,
+            "end_line": 120,
+            "label": "Router & lazy views"
+          },
+          {
+            "path": "src/context/AppContext.tsx",
+            "line": 460,
+            "end_line": 520,
+            "label": "DB sync actions"
+          },
+          {
+            "path": "src/context/AppContext.tsx",
+            "line": 1950,
+            "end_line": 1967,
+            "label": "SSE & BroadcastChannel"
+          }
+        ]
+      },
+      {
+        "id": "modules",
+        "type": "frontend",
+        "label": "7 Phân hệ Nghiệp vụ",
+        "sublabel": "Social · Chat · Work · HRM · CRM · BI",
+        "explanation": "Các màn hình nghiệp vụ nạp lười (lazy-loaded) gồm mạng xã hội nội bộ, trò chuyện, công việc, nhân sự-chấm công và CRM.",
+        "pos": [
+          895,
+          220
+        ],
+        "size": [
+          225,
+          60
+        ],
+        "sources": [
+          {
+            "path": "src/App.tsx",
+            "line": 6,
+            "end_line": 21,
+            "label": "Lazy workspaces"
+          },
+          {
+            "path": "src/components/hrm/HrmWorkspace.tsx",
+            "line": 1,
+            "end_line": 35,
+            "label": "HRM & GPS attendance"
+          }
+        ]
+      },
+      {
+        "id": "admin_portal",
+        "type": "security",
+        "label": "Cổng Quản trị (/admin)",
+        "sublabel": "Phân quyền, IP & Bảng DB",
+        "pos": [
+          630,
+          220
+        ],
+        "size": [
+          200,
+          60
+        ],
+        "sources": [
+          {
+            "path": "src/App.tsx",
+            "line": 88,
+            "end_line": 119,
+            "label": "/admin route"
+          },
+          {
+            "path": "server/index.mjs",
+            "line": 338,
+            "end_line": 401,
+            "label": "Admin login & preview"
+          }
+        ]
+      },
+      {
+        "id": "api_server",
+        "type": "backend",
+        "label": "Máy chủ HTTP Node.js",
+        "sublabel": "Port 3001 / 6060 / 80 + dist/",
+        "explanation": "Máy chủ HTTP thuần phục vụ tệp tĩnh dist/ nén gzip, tiếp nhận /api/state và chuyển tiếp sự kiện đồng bộ.",
+        "pos": [
+          290,
+          365
+        ],
+        "size": [
+          205,
+          95
+        ],
+        "sources": [
+          {
+            "path": "server/index.mjs",
+            "line": 258,
+            "end_line": 295,
+            "label": "Static dist/ gzip"
+          },
+          {
+            "path": "server/index.mjs",
+            "line": 527,
+            "end_line": 561,
+            "label": "GET/PUT /api/state"
+          },
+          {
+            "path": "server/index.mjs",
+            "line": 783,
+            "end_line": 811,
+            "label": "HTTP listeners"
+          }
+        ]
+      },
+      {
+        "id": "auth_gate",
+        "type": "security",
+        "label": "Xác thực HMAC & Bảo trì",
+        "sublabel": "Rate limit + Maintenance",
+        "explanation": "Kiểm tra chế độ bảo trì IT, giới hạn 5 lần sai trong 5 phút và cấp token HMAC-SHA256 khi đăng nhập.",
+        "pos": [
+          630,
+          415
+        ],
+        "size": [
+          205,
+          64
+        ],
+        "sources": [
+          {
+            "path": "server/index.mjs",
+            "line": 36,
+            "end_line": 45,
+            "label": "HMAC tokens"
+          },
+          {
+            "path": "server/index.mjs",
+            "line": 404,
+            "end_line": 450,
+            "label": "Login & maintenance"
+          }
+        ]
+      },
+      {
+        "id": "realtime_hub",
+        "type": "messagebus",
+        "label": "Kênh SSE & WebSocket Relay",
+        "sublabel": "/calls/stream · /calls/relay",
+        "explanation": "Đẩy sự kiện cập nhật dữ liệu và tin nhắn mới qua SSE, đồng thời chuyển tiếp âm thanh WebSocket khi P2P qua NAT/4G bị chặn.",
+        "pos": [
+          895,
+          540
+        ],
+        "size": [
+          225,
+          64
+        ],
+        "sources": [
+          {
+            "path": "server/index.mjs",
+            "line": 511,
+            "end_line": 525,
+            "label": "Signal broadcast"
+          },
+          {
+            "path": "server/index.mjs",
+            "line": 746,
+            "end_line": 781,
+            "label": "WebSocket upgrade"
+          }
+        ]
+      },
+      {
+        "id": "sqlite_db",
+        "type": "database",
+        "label": "SQLite Database (WAL)",
+        "sublabel": "data/oneoffice.db (22 bảng)",
+        "explanation": "Lưu trữ tập trung 22 bảng nghiệp vụ bằng node:sqlite chế độ WAL và tự động loại bỏ mật khẩu khỏi payload đọc.",
+        "pos": [
+          290,
+          540
+        ],
+        "size": [
+          205,
+          64
+        ],
+        "sources": [
+          {
+            "path": "server/db.mjs",
+            "line": 13,
+            "end_line": 41,
+            "label": "WAL & 22 tables"
+          },
+          {
+            "path": "server/db.mjs",
+            "line": 330,
+            "end_line": 395,
+            "label": "Transactional save"
+          }
+        ]
+      }
+    ],
+    "boundaries": [
+      {
+        "kind": "region",
+        "label": "Máy chủ 1Tech tại Công ty (Windows / LAN)",
+        "wraps": [
+          "api_server",
+          "auth_gate",
+          "realtime_hub",
+          "sqlite_db"
+        ]
+      },
+      {
+        "kind": "security-group",
+        "label": "Lớp kiểm soát truy cập & xác thực",
+        "wraps": [
+          "api_server",
+          "auth_gate"
+        ]
+      }
+    ],
+    "connections": [
+      {
+        "id": "users-tunnel",
+        "from": "users",
+        "to": "tunnel",
+        "label": "HTTPS",
+        "variant": "emphasis"
+      },
+      {
+        "id": "users-mobile",
+        "from": "users",
+        "to": "mobile",
+        "label": "Mở app"
+      },
+      {
+        "id": "mobile-tunnel",
+        "from": "mobile",
+        "to": "tunnel",
+        "label": "API Fallback",
+        "variant": "dashed"
+      },
+      {
+        "id": "tunnel-api",
+        "from": "tunnel",
+        "to": "api_server",
+        "label": "Proxy :6060",
+        "variant": "emphasis"
+      },
+      {
+        "id": "api-spa",
+        "from": "api_server",
+        "to": "web_spa",
+        "label": "Tải dist/",
+        "fromSide": "right",
+        "toSide": "left"
+      },
+      {
+        "id": "spa-modules",
+        "from": "web_spa",
+        "to": "modules",
+        "label": "Render UI"
+      },
+      {
+        "id": "spa-admin",
+        "from": "web_spa",
+        "to": "admin_portal",
+        "label": "/admin",
+        "variant": "security"
+      },
+      {
+        "id": "spa-api-sync",
+        "from": "web_spa",
+        "to": "api_server",
+        "label": "PUT/GET /api/state",
+        "variant": "emphasis",
+        "fromSide": "left",
+        "toSide": "right"
+      },
+      {
+        "id": "admin-auth",
+        "from": "admin_portal",
+        "to": "auth_gate",
+        "label": "Xác thực IT",
+        "variant": "security"
+      },
+      {
+        "id": "api-auth",
+        "from": "api_server",
+        "to": "auth_gate",
+        "label": "Kiểm tra phiên",
+        "variant": "security",
+        "fromSide": "right",
+        "toSide": "left"
+      },
+      {
+        "id": "modules-realtime",
+        "from": "modules",
+        "to": "realtime_hub",
+        "label": "SSE & WS Call",
+        "variant": "dashed"
+      },
+      {
+        "id": "realtime-spa",
+        "from": "realtime_hub",
+        "to": "web_spa",
+        "label": "Đẩy db-updated",
+        "fromSide": "right",
+        "toSide": "right",
+        "via": [
+          [
+            1165,
+            572
+          ],
+          [
+            1165,
+            90
+          ]
+        ]
+      },
+      {
+        "id": "api-db",
+        "from": "api_server",
+        "to": "sqlite_db",
+        "label": "Đọc / Ghi WAL",
+        "variant": "emphasis"
+      },
+      {
+        "id": "realtime-db",
+        "from": "realtime_hub",
+        "to": "sqlite_db",
+        "label": "Lưu tin chat"
+      }
+    ],
+    "cards": [
+      {
+        "dot": "cyan",
+        "title": "Giao diện & Di động",
+        "items": [
+          "React 19 + Tailwind CSS v4 đóng gói thành dist/",
+          "Capacitor 8 nhúng WebView cho Android/iOS kèm fallback domain/LAN"
+        ]
+      },
+      {
+        "dot": "emerald",
+        "title": "Máy chủ & Lưu trữ",
+        "items": [
+          "Node HTTP lắng nghe :3001 (API), :6060 (Tunnel), :80 (LAN)",
+          "SQLite WAL tại data/oneoffice.db lưu đồng bộ 22 bảng ở HEAD"
+        ]
+      },
+      {
+        "dot": "rose",
+        "title": "Bảo mật & Thời gian thực",
+        "items": [
+          "HMAC token, giới hạn sai mật khẩu, chế độ bảo trì & lọc mật khẩu",
+          "SSE đẩy db-updated/tin chat; WebSocket Relay chuyển âm thanh qua NAT/4G"
+        ]
+      }
+    ]
+  },
+  "map": null,
+  "run": {
+    "locale": "en",
+    "openAnalysis": true,
+    "resume": {
+      "command": "node C:\\Users\\Phongtq\\.gemini\\config\\skills\\archify\\bin\\archify.mjs start D:\\DUAN\\1Office --ir D:\\DUAN\\1Office\\.archify\\architecture-1tech-workplace\\candidate.json --out D:\\DUAN\\1Office\\.archify\\diagnosis --locale en --language ts --baseline D:\\DUAN\\1Office\\.archify\\diagnosis\\baseline.json --quality showcase",
+      "shell": "cmd.exe"
+    },
+    "suppressed": [],
+    "exclude": [
+      "**/node_modules/**",
+      "**/dist/**",
+      "**/build/**",
+      "**/target/**/*.java",
+      "**/coverage/**",
+      "**/*.d.ts",
+      "**/venv/**",
+      "**/venv-*/**",
+      "**/.venv/**",
+      "**/site-packages/**",
+      "**/__pycache__/**",
+      "**/.pytest_cache/**",
+      "**/.git/**",
+      "**/_archive/**"
+    ],
+    "otherLanguages": [
+      {
+        "adapter": "py",
+        "files": 1
+      },
+      {
+        "adapter": "java",
+        "files": 3
+      }
+    ],
+    "boundaries": null
+  }
+}

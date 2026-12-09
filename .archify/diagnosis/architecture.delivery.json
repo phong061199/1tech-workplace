@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "7e50a0c7-194c-4db0-901a-e260b4883bf6",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "D:\\DUAN\\1Office\\.archify\\diagnosis\\.analysis-input-685ae709294d2830ab68b3f9.json",
+  "output": "D:\\DUAN\\1Office\\.archify\\diagnosis\\architecture.html",
+  "specification": {
+    "sha256": "f95188e4d43d01f87b0bbd2e866b2d6ecdbb395db37cdeddfb2b0bf26cb400fd",
+    "bytes": 7730
+  },
+  "artifact": {
+    "sha256": "201eedea4796b9f2364eb04e6e2aab2a8c94cf727843212062e40c26c5d2f370",
+    "bytes": 968093
+  }
+}

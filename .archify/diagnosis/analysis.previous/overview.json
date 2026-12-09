@@ -1,0 +1,6006 @@
+{
+  "verdict": "attention",
+  "counts": {
+    "findings": 306,
+    "error": 0,
+    "warning": 166,
+    "info": 140,
+    "accepted": 0,
+    "acceptedErrors": 0,
+    "offDiagram": 266
+  },
+  "review": null,
+  "groups": [
+    {
+      "code": "complexity/function",
+      "severity": "warning",
+      "count": 298,
+      "ids": [
+        "COMP-b9d4b9c4ab9e",
+        "COMP-dbd44f2bd46e",
+        "COMP-3972962409dd",
+        "COMP-7bd349831a54",
+        "COMP-026a9f69836b",
+        "COMP-c4b0a9568686",
+        "COMP-cfa17571899a",
+        "COMP-fd572e36ab65",
+        "COMP-2c85145995b5",
+        "COMP-e026e8adfde4",
+        "COMP-2f64da9e1f50",
+        "COMP-b0eafed82eb8",
+        "COMP-15e8877de40c",
+        "COMP-3bc9ce8275a6",
+        "COMP-5c8bc1cf88ff",
+        "COMP-b89fdeb7ae88",
+        "COMP-6041d7b6b9e2",
+        "COMP-f99faa4c7d6d",
+        "COMP-2dcb34bcf9c2",
+        "COMP-3419fab44e47",
+        "COMP-bea81ead4d67",
+        "COMP-56a854b6a0e3",
+        "COMP-9025986fdc71",
+        "COMP-5ca5208717d1",
+        "COMP-51d53b1c4e35",
+        "COMP-61013085e45d",
+        "COMP-22d46e9cf77e",
+        "COMP-4e82bf195395",
+        "COMP-ed1ca1d1c078",
+        "COMP-e3702c11b7a7",
+        "COMP-fad2aeacc67d",
+        "COMP-caded1a11745",
+        "COMP-ef6bb63d9523",
+        "COMP-457196888c8f",
+        "COMP-871005550591",
+        "COMP-e64e507f492d",
+        "COMP-11b146d0b019",
+        "COMP-325b857a130d",
+        "COMP-9ed3a2459304",
+        "COMP-6123d2e4a108",
+        "COMP-7033e81a6f8b",
+        "COMP-495d2f51e822",
+        "COMP-a3bb71fa4f1f",
+        "COMP-b2cacdc91617",
+        "COMP-f028123e70a6",
+        "COMP-97898059fc57",
+        "COMP-eeacd28f6d4b",
+        "COMP-55ee3963fab6",
+        "COMP-7d651b8efac1",
+        "COMP-c05ca356bd8a",
+        "COMP-3eae8391114f",
+        "COMP-4bc183e71552",
+        "COMP-d798016af46d",
+        "COMP-4fe0239a790e",
+        "COMP-c87297ebd554",
+        "COMP-8e441e9b24a3",
+        "COMP-c11f74fa9b2a",
+        "COMP-d065abc2efa8",
+        "COMP-df12d535fc10",
+        "COMP-fb0f3b085030",
+        "COMP-2d190c3e6381",
+        "COMP-91c4986021c3",
+        "COMP-81f5b7c0df93",
+        "COMP-b4c648c52f71",
+        "COMP-a95c2e403255",
+        "COMP-c576955b01e6",
+        "COMP-a1fca8049438",
+        "COMP-1fbf755c2214",
+        "COMP-38f3e0af7980",
+        "COMP-407b76c41a65",
+        "COMP-4340692b7452",
+        "COMP-a8290a679f74",
+        "COMP-bf6d376b1a1c",
+        "COMP-cb5882c0cda7",
+        "COMP-f44eb0653f31",
+        "COMP-3afa2efe09b3",
+        "COMP-50ace2ce22ca",
+        "COMP-7678f3329448",
+        "COMP-fcd54ce5c63f",
+        "COMP-98b67fd981c2",
+        "COMP-014eaec89fce",
+        "COMP-f33d302d1f72",
+        "COMP-410a46c42c79",
+        "COMP-090a175f0461",
+        "COMP-6cbc51bc3621",
+        "COMP-87e91357c801",
+        "COMP-8a213ff87fdc",
+        "COMP-9799aed3fc1d",
+        "COMP-f96ecd98a17e",
+        "COMP-1a2640db3856",
+        "COMP-a0af0678b50a",
+        "COMP-df7305757b4c",
+        "COMP-3ead9fbbd329",
+        "COMP-739027ca61e7",
+        "COMP-fbd172f7c521",
+        "COMP-44e23fc6c925",
+        "COMP-5d4560b86aef",
+        "COMP-b683b09f2f74",
+        "COMP-f3a880095f1a",
+        "COMP-07eff5e32c36",
+        "COMP-6e62eec7270a",
+        "COMP-1d8f918f14ad",
+        "COMP-1c772865da05",
+        "COMP-88ffc184e8c4",
+        "COMP-9c55b8f8f18a",
+        "COMP-b0aca607b493",
+        "COMP-11fb997ce909",
+        "COMP-b1b096dd326c",
+        "COMP-06b3482eef6a",
+        "COMP-2cdffc080958",
+        "COMP-f52c28c56860",
+        "COMP-44d6d33777a7",
+        "COMP-4ec3c232406a",
+        "COMP-60b8d82e1d1b",
+        "COMP-8287e64b454e",
+        "COMP-b97219b79dac",
+        "COMP-cf0d9ed73083",
+        "COMP-e451b25c5705",
+        "COMP-e7a96818e428",
+        "COMP-f0e8981bc1f7",
+        "COMP-f2d3759d0f0f",
+        "COMP-1c5839ed7195",
+        "COMP-7c32c1def1cb",
+        "COMP-056cb87172ce",
+        "COMP-11d753db94d5",
+        "COMP-2827eab2c030",
+        "COMP-329b4713fe6e",
+        "COMP-52b0b5c1fe1b",
+        "COMP-971cce9e73e6",
+        "COMP-b46d451b9e1b",
+        "COMP-b79c0c300df7",
+        "COMP-bcf8d76ee642",
+        "COMP-5364bf492774",
+        "COMP-6a3d240953e4",
+        "COMP-a2fd30e44563",
+        "COMP-bcb06c7bf9f1",
+        "COMP-cd956d87aee1",
+        "COMP-cea2e0cd9bf7",
+        "COMP-01178e4af7f2",
+        "COMP-0f14d57c93b5",
+        "COMP-46609485b979",
+        "COMP-51a25a166fb5",
+        "COMP-8b60284a8710",
+        "COMP-94d44408aca7",
+        "COMP-a4e03991a9ba",
+        "COMP-a5e3c6c2202b",
+        "COMP-b8832c6937b1",
+        "COMP-db173e7264e4",
+        "COMP-55cf75646a35",
+        "COMP-f6fa3d4605d8",
+        "COMP-bd241bc160a0",
+        "COMP-ea21b67d940a",
+        "COMP-7d8a7dd24d27",
+        "COMP-ac040bee954b",
+        "COMP-4f02ec52c52a",
+        "COMP-9a43403785ac",
+        "COMP-9d69aabbc31c",
+        "COMP-c7071d2480d0",
+        "COMP-16bae434661d",
+        "COMP-99ae01d99335",
+        "COMP-6a28ab0278cb",
+        "COMP-735cbbf75aaa",
+        "COMP-a3ce985bd266",
+        "COMP-c2471b91319d",
+        "COMP-19baa30f2023",
+        "COMP-22dd06dd15cd",
+        "COMP-32a1d4981e1f",
+        "COMP-3b42a32ed678",
+        "COMP-6079940e51c8",
+        "COMP-6195b4903739",
+        "COMP-6af3afe79586",
+        "COMP-8750b49aafe7",
+        "COMP-b865332c4670",
+        "COMP-cd77db2adba2",
+        "COMP-115680b31472",
+        "COMP-45080abb6e78",
+        "COMP-5f0fb0fd1ff3",
+        "COMP-6421d53a3f2c",
+        "COMP-8fc20c361d79",
+        "COMP-a5c4c131a650",
+        "COMP-ab0517afbe56",
+        "COMP-adac6555034b",
+        "COMP-ca84a7165a55",
+        "COMP-d85209cb7078",
+        "COMP-fb19bbefdc0d",
+        "COMP-ff809ca42a83",
+        "COMP-a07054cebc13",
+        "COMP-22a525b4d507",
+        "COMP-25327559dca6",
+        "COMP-370aa4e7d6f6",
+        "COMP-74c6edd09222",
+        "COMP-ae9c9b9ba392",
+        "COMP-d4efedd7abd2",
+        "COMP-955322afc0c5",
+        "COMP-07ce303a250a",
+        "COMP-605de042d6b0",
+        "COMP-93993aea45ef",
+        "COMP-b85889c2f9ef",
+        "COMP-ccace9dcd187",
+        "COMP-d881104e1028",
+        "COMP-bafaee42700c",
+        "COMP-3a3a39af3a45",
+        "COMP-dde768170ed2",
+        "COMP-034d2dea23ca",
+        "COMP-0812dfe92ee1",
+        "COMP-1d4a3025f107",
+        "COMP-1d80713556b8",
+        "COMP-37f4d0992b11",
+        "COMP-5161610265de",
+        "COMP-72b387431f83",
+        "COMP-b595633e0148",
+        "COMP-c74114d3c0f8",
+        "COMP-ca016126d36c",
+        "COMP-caa028d5f253",
+        "COMP-e44a1a8d2244",
+        "COMP-dd5c0648be89",
+        "COMP-f126919e929d",
+        "COMP-ec4d71b8e865",
+        "COMP-055a993a2cc0",
+        "COMP-8010cbc51261",
+        "COMP-0a3178b2ce1e",
+        "COMP-20379db59a19",
+        "COMP-2a15febfd242",
+        "COMP-3308b156fb29",
+        "COMP-4b812652e794",
+        "COMP-559476a58b4b",
+        "COMP-6c60d390137b",
+        "COMP-97fb7e99824e",
+        "COMP-9bdef25bd01a",
+        "COMP-a290b308a288",
+        "COMP-d3701282dda2",
+        "COMP-ff1a6cfa3401",
+        "COMP-d3e34e6e5ece",
+        "COMP-dccbc779d6e2",
+        "COMP-7000fc2f7c27",
+        "COMP-125b5e3626b5",
+        "COMP-1280a6d3d8e3",
+        "COMP-1b08e7fc5fae",
+        "COMP-406a2371f40d",
+        "COMP-48e716af0a2c",
+        "COMP-78124166a1ff",
+        "COMP-b3c93469ecad",
+        "COMP-bea6250f8a75",
+        "COMP-cf85574f4584",
+        "COMP-e5da605686d2",
+        "COMP-e68b636f7dbf",
+        "COMP-fa0883861e0d",
+        "COMP-6fa22f8b1da2",
+        "COMP-4033c02489fb",
+        "COMP-462ffd2ad9f7",
+        "COMP-50a995774d12",
+        "COMP-5b1e70a96e6b",
+        "COMP-76e5a87b70e6",
+        "COMP-7b214764debb",
+        "COMP-97e4171ef0f3",
+        "COMP-b6ab0d39cc50",
+        "COMP-d5346801ec91",
+        "COMP-e24213877be4",
+        "COMP-f39eb3d7adf5",
+        "COMP-f6a3723ef6bf",
+        "COMP-f8157b1c1f91",
+        "COMP-f9e19c9223bd",
+        "COMP-007f531e6ba8",
+        "COMP-0486a7a4697c",
+        "COMP-0678109b2a0a",
+        "COMP-1b6d064342d3",
+        "COMP-27bf93569348",
+        "COMP-2aac35ebb6dc",
+        "COMP-2c793b935430",
+        "COMP-32e5d758c987",
+        "COMP-39ffd4b25875",
+        "COMP-3ed5755b9d59",
+        "COMP-4416e4c5ac3f",
+        "COMP-4507dd9c9211",
+        "COMP-4c4a7863c05d",
+        "COMP-500b4d67b063",
+        "COMP-54fae9f310df",
+        "COMP-56cf0ae3e63d",
+        "COMP-74963b283721",
+        "COMP-89da90909776",
+        "COMP-8b08c2ec03b1",
+        "COMP-93855331f64b",
+        "COMP-9c111bc2ff94",
+        "COMP-9d3e1db3d526",
+        "COMP-a98ffc18686e",
+        "COMP-b52e061f196f",
+        "COMP-d505934688ff",
+        "COMP-f03de4262cbe",
+        "COMP-f63b9f9ad1ec",
+        "COMP-f68e3397f9b9",
+        "COMP-1005166fba54",
+        "COMP-4f8e42cf84ed",
+        "COMP-2c892b280624",
+        "COMP-fc1a65ca629a",
+        "COMP-28b7cf6f28a4",
+        "COMP-d14132366996",
+        "COMP-61405ef85a05",
+        "COMP-dc659b33d2a5"
+      ]
+    },
+    {
+      "code": "coupling/concentration",
+      "severity": "warning",
+      "count": 4,
+      "ids": [
+        "COUP-583cda131b29",
+        "COUP-0f45d64e2fe5",
+        "COUP-34dc23aeccd8",
+        "COUP-cf8e5a80e95a"
+      ]
+    },
+    {
+      "code": "coupling/import-cycle",
+      "severity": "warning",
+      "count": 2,
+      "ids": [
+        "COUP-3f6f64c14690",
+        "COUP-f1fc7e2960d9"
+      ]
+    },
+    {
+      "code": "coupling/internal-leak",
+      "severity": "info",
+      "count": 2,
+      "ids": [
+        "COUP-b290c756353b",
+        "COUP-9cba5b4e4de2"
+      ]
+    }
+  ],
+  "priorities": [
+    "COMP-b9d4b9c4ab9e",
+    "COUP-583cda131b29",
+    "COUP-3f6f64c14690"
+  ],
+  "investigation": {
+    "leads": [
+      {
+        "id": "COMP-b9d4b9c4ab9e",
+        "code": "complexity/function",
+        "severity": "warning",
+        "message": "ub.<locals>.cp in ios/App/App/public/assets/index-CbTono0U.js has cyclomatic complexity 181 and nesting depth 7 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+        "where": "ios/App/App/public/assets/index-CbTono0U.js:33",
+        "symbol": "ub.<locals>.cp",
+        "impact": {
+          "modules": 1,
+          "size": 181,
+          "fanIn": 0,
+          "files": 15
+        }
+      },
+      {
+        "id": "COUP-583cda131b29",
+        "code": "coupling/concentration",
+        "severity": "warning",
+        "message": "src/context/AppContext.tsx is 2954 lines long (threshold 1500). A file this size is hard to review and to find things in; whether to split it depends on what it is responsible for.",
+        "where": "src/context/AppContext.tsx",
+        "symbol": null,
+        "impact": {
+          "modules": 1,
+          "size": 0,
+          "fanIn": 3,
+          "files": 1
+        }
+      },
+      {
+        "id": "COUP-3f6f64c14690",
+        "code": "coupling/import-cycle",
+        "severity": "warning",
+        "message": "9 files form a dependency cycle containing deferred or conditional imports: ios/App/App/public/assets/BiWorkspace-Cw1ir4Dw.js → ios/App/App/public/assets/index-CbTono0U.js → ios/App/App/public/assets/BiWorkspace-Cw1ir4Dw.js. Initialization-time behavior is not proven: functions can be called during import, and dynamic imports or guards need execution context. Any module-scope subcycles are reported separately.",
+        "where": "ios/App/App/public/assets/BiWorkspace-Cw1ir4Dw.js:1",
+        "symbol": null,
+        "impact": {
+          "modules": 1,
+          "size": 0,
+          "fanIn": 0,
+          "files": 9
+        }
+      }
+    ],
+    "architecture": {
+      "modules": 15,
+      "edges": 15,
+      "hotspots": [
+        {
+          "id": "src-components",
+          "path": "src/components",
+          "files": 21,
+          "loc": 15683,
+          "fanIn": 1,
+          "fanOut": 4,
+          "instability": 0.8,
+          "entry": [
+            "src/components/admin/ItAdminPortal.tsx",
+            "src/components/auth/LoginCard.tsx",
+            "src/components/bi/BiWorkspace.tsx"
+          ],
+          "readingWeight": 31366
+        },
+        {
+          "id": "src-context",
+          "path": "src/context",
+          "files": 1,
+          "loc": 2954,
+          "fanIn": 3,
+          "fanOut": 3,
+          "instability": 0.5,
+          "entry": [
+            "src/context/AppContext.tsx"
+          ],
+          "readingWeight": 8862
+        },
+        {
+          "id": "src-utils",
+          "path": "src/utils",
+          "files": 8,
+          "loc": 1088,
+          "fanIn": 4,
+          "fanOut": 1,
+          "instability": 0.2,
+          "entry": [
+            "src/utils/dateUtils.ts",
+            "src/utils/apiClient.ts",
+            "src/utils/exportExcel.ts"
+          ],
+          "readingWeight": 3614.258
+        },
+        {
+          "id": "src-data",
+          "path": "src/data",
+          "files": 1,
+          "loc": 1358,
+          "fanIn": 1,
+          "fanOut": 1,
+          "instability": 0.5,
+          "entry": [
+            "src/data/seedData.ts"
+          ],
+          "readingWeight": 2716
+        },
+        {
+          "id": "src-hooks",
+          "path": "src/hooks",
+          "files": 1,
+          "loc": 1157,
+          "fanIn": 1,
+          "fanOut": 3,
+          "instability": 0.75,
+          "entry": [
+            "src/hooks/useCallMedia.ts"
+          ],
+          "readingWeight": 2314
+        }
+      ],
+      "hotspotRanking": "Connected modules ordered by loc * (1 + log2(1 + fanIn)), then fanIn, fanOut and id. A bounded reading order, not inferred business importance, defect severity or refactoring advice.",
+      "strongestEdges": [
+        {
+          "from": "src-components",
+          "to": "src-utils",
+          "weight": 20,
+          "sample": "src/components/admin/ItAdminPortal.tsx:39"
+        },
+        {
+          "from": "src-components",
+          "to": "src-context",
+          "weight": 18,
+          "sample": "src/components/admin/ItAdminPortal.tsx:38"
+        },
+        {
+          "from": "src-components",
+          "to": "src-types",
+          "weight": 15,
+          "sample": "src/components/admin/ItAdminPortal.tsx:40"
+        },
+        {
+          "from": "src",
+          "to": "src-components",
+          "weight": 10,
+          "sample": "src/App.tsx:3"
+        },
+        {
+          "from": "src-context",
+          "to": "src-utils",
+          "weight": 5,
+          "sample": "src/context/AppContext.tsx:66"
+        }
+      ],
+      "structuralSignals": [
+        {
+          "id": "COUP-0f45d64e2fe5",
+          "code": "coupling/concentration",
+          "severity": "warning",
+          "message": "src/components/admin/ItAdminPortal.tsx is 2320 lines long (threshold 1500). A file this size is hard to review and to find things in; whether to split it depends on what it is responsible for.",
+          "where": "src/components/admin/ItAdminPortal.tsx",
+          "impact": {
+            "modules": 1,
+            "size": 0,
+            "fanIn": 1,
+            "files": 21
+          }
+        },
+        {
+          "id": "COUP-f1fc7e2960d9",
+          "code": "coupling/import-cycle",
+          "severity": "warning",
+          "message": "9 files form a dependency cycle containing deferred or conditional imports: android/app/src/main/assets/public/assets/BiWorkspace-buOvW-_N.js → android/app/src/main/assets/public/assets/index-CvKOE8QU.js → android/app/src/main/assets/public/assets/BiWorkspace-buOvW-_N.js. Initialization-time behavior is not proven: functions can be called during import, and dynamic imports or guards need execution context. Any module-scope subcycles are reported separately.",
+          "where": "android/app/src/main/assets/public/assets/BiWorkspace-buOvW-_N.js:1",
+          "impact": {
+            "modules": 1,
+            "size": 0,
+            "fanIn": 0,
+            "files": 9
+          }
+        },
+        {
+          "id": "COUP-b290c756353b",
+          "code": "coupling/internal-leak",
+          "severity": "info",
+          "message": "src/utils has no entry file: 4 modules import 8 of its 8 files directly (28 imports).",
+          "where": "src/components/admin/ItAdminPortal.tsx:39",
+          "impact": {
+            "modules": 1,
+            "size": 0,
+            "fanIn": 4,
+            "files": 8
+          }
+        },
+        {
+          "id": "COUP-34dc23aeccd8",
+          "code": "coupling/concentration",
+          "severity": "warning",
+          "message": "src/components: it holds 58% of the analyzed source lines (15683 of 27234, in 21 files). This is a static fact about where the project is concentrated, not proof that the module should be split.",
+          "where": "module src-components",
+          "impact": {
+            "modules": 1,
+            "size": 0,
+            "fanIn": 1,
+            "files": 21
+          }
+        },
+        {
+          "id": "COUP-cf8e5a80e95a",
+          "code": "coupling/concentration",
+          "severity": "warning",
+          "message": "src/components/crm/CrmWorkspace.tsx is 1696 lines long (threshold 1500). A file this size is hard to review and to find things in; whether to split it depends on what it is responsible for.",
+          "where": "src/components/crm/CrmWorkspace.tsx",
+          "impact": {
+            "modules": 1,
+            "size": 0,
+            "fanIn": 1,
+            "files": 21
+          }
+        }
+      ]
+    }
+  },
+  "findings": [
+    {
+      "id": "COMP-b9d4b9c4ab9e",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 181,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-dbd44f2bd46e",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 181,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-3972962409dd",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 169,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-7bd349831a54",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 169,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-026a9f69836b",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 148,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-c4b0a9568686",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 148,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-cfa17571899a",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 148,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-fd572e36ab65",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 148,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-2c85145995b5",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [
+        "modules"
+      ],
+      "moduleIds": [
+        "src-components"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 147,
+        "fanIn": 1,
+        "files": 21
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-e026e8adfde4",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 144,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-2f64da9e1f50",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 139,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-b0eafed82eb8",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 139,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-15e8877de40c",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 136,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-3bc9ce8275a6",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 136,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-5c8bc1cf88ff",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 136,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-b89fdeb7ae88",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 136,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-6041d7b6b9e2",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 135,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-f99faa4c7d6d",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [
+        "modules"
+      ],
+      "moduleIds": [
+        "src-components"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 114,
+        "fanIn": 1,
+        "files": 21
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-2dcb34bcf9c2",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 114,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-3419fab44e47",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 110,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-bea81ead4d67",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 110,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-56a854b6a0e3",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [
+        "modules"
+      ],
+      "moduleIds": [
+        "src-components"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 105,
+        "fanIn": 1,
+        "files": 21
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-9025986fdc71",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [
+        "tunnel",
+        "admin_portal",
+        "api_server",
+        "auth_gate",
+        "realtime_hub",
+        "sqlite_db"
+      ],
+      "moduleIds": [
+        "server"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 101,
+        "fanIn": 0,
+        "files": 3
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-5ca5208717d1",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [
+        "modules"
+      ],
+      "moduleIds": [
+        "src-components"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 100,
+        "fanIn": 1,
+        "files": 21
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-51d53b1c4e35",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [
+        "tunnel",
+        "admin_portal",
+        "api_server",
+        "auth_gate",
+        "realtime_hub",
+        "sqlite_db"
+      ],
+      "moduleIds": [
+        "server"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 100,
+        "fanIn": 0,
+        "files": 3
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-61013085e45d",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 94,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-22d46e9cf77e",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 91,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-4e82bf195395",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 91,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-ed1ca1d1c078",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [
+        "modules"
+      ],
+      "moduleIds": [
+        "src-components"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 85,
+        "fanIn": 1,
+        "files": 21
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-e3702c11b7a7",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 85,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-fad2aeacc67d",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 85,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-caded1a11745",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 84,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-ef6bb63d9523",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 84,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-457196888c8f",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 81,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-871005550591",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 79,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-e64e507f492d",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 79,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-11b146d0b019",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [
+        "web_spa",
+        "modules",
+        "admin_portal"
+      ],
+      "moduleIds": [
+        "src-hooks"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 78,
+        "fanIn": 1,
+        "files": 1
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-325b857a130d",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 78,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-9ed3a2459304",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 78,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-6123d2e4a108",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [
+        "modules"
+      ],
+      "moduleIds": [
+        "src-components"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 75,
+        "fanIn": 1,
+        "files": 21
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-7033e81a6f8b",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [
+        "modules"
+      ],
+      "moduleIds": [
+        "src-components"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 74,
+        "fanIn": 1,
+        "files": 21
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-495d2f51e822",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 74,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-a3bb71fa4f1f",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 71,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-b2cacdc91617",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "floorplan"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 68,
+        "fanIn": 0,
+        "files": 3
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-f028123e70a6",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 62,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-97898059fc57",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 59,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-eeacd28f6d4b",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 59,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-55ee3963fab6",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [
+        "web_spa"
+      ],
+      "moduleIds": [
+        "src-context"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 56,
+        "fanIn": 3,
+        "files": 1
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-7d651b8efac1",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 55,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-c05ca356bd8a",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [
+        "web_spa"
+      ],
+      "moduleIds": [
+        "src-context"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 54,
+        "fanIn": 3,
+        "files": 1
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-3eae8391114f",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [
+        "modules"
+      ],
+      "moduleIds": [
+        "src-components"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 53,
+        "fanIn": 1,
+        "files": 21
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-4bc183e71552",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 52,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-d798016af46d",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 52,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-4fe0239a790e",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 49,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-c87297ebd554",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 49,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-8e441e9b24a3",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 48,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-c11f74fa9b2a",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 48,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-d065abc2efa8",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 48,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-df12d535fc10",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 48,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-fb0f3b085030",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 48,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-2d190c3e6381",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 47,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-91c4986021c3",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 47,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-81f5b7c0df93",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 46,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-b4c648c52f71",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 46,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-a95c2e403255",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [
+        "modules"
+      ],
+      "moduleIds": [
+        "src-components"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 44,
+        "fanIn": 1,
+        "files": 21
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-c576955b01e6",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 44,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-a1fca8049438",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [
+        "tunnel"
+      ],
+      "moduleIds": [
+        "src-utils"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 42,
+        "fanIn": 4,
+        "files": 8
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-1fbf755c2214",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 42,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-38f3e0af7980",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 42,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-407b76c41a65",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 42,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-4340692b7452",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 42,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-a8290a679f74",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 42,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-bf6d376b1a1c",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 42,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-cb5882c0cda7",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 42,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-f44eb0653f31",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [
+        "web_spa"
+      ],
+      "moduleIds": [
+        "src-context"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 41,
+        "fanIn": 3,
+        "files": 1
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-3afa2efe09b3",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 41,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-50ace2ce22ca",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [
+        "modules"
+      ],
+      "moduleIds": [
+        "src-components"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 40,
+        "fanIn": 1,
+        "files": 21
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-7678f3329448",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 40,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-fcd54ce5c63f",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 40,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-98b67fd981c2",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [
+        "tunnel"
+      ],
+      "moduleIds": [
+        "src-utils"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 39,
+        "fanIn": 4,
+        "files": 8
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-014eaec89fce",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 39,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-f33d302d1f72",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 39,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-410a46c42c79",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [
+        "modules"
+      ],
+      "moduleIds": [
+        "src-components"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 38,
+        "fanIn": 1,
+        "files": 21
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-090a175f0461",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 38,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-6cbc51bc3621",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 38,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-87e91357c801",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 38,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-8a213ff87fdc",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 38,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-9799aed3fc1d",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 38,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-f96ecd98a17e",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 38,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-1a2640db3856",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 35,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-a0af0678b50a",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 35,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-df7305757b4c",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 35,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-3ead9fbbd329",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [
+        "web_spa",
+        "modules",
+        "admin_portal"
+      ],
+      "moduleIds": [
+        "src-hooks"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 34,
+        "fanIn": 1,
+        "files": 1
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-739027ca61e7",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 34,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-fbd172f7c521",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 34,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-44e23fc6c925",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [
+        "modules"
+      ],
+      "moduleIds": [
+        "src-components"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 33,
+        "fanIn": 1,
+        "files": 21
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-5d4560b86aef",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 33,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-b683b09f2f74",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 33,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-f3a880095f1a",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 33,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-07eff5e32c36",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 32,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-6e62eec7270a",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 32,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-1d8f918f14ad",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "floorplan"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 32,
+        "fanIn": 0,
+        "files": 3
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-1c772865da05",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 31,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-88ffc184e8c4",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 31,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-9c55b8f8f18a",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 31,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-b0aca607b493",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 31,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-11fb997ce909",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 30,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-b1b096dd326c",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 30,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-06b3482eef6a",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 29,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-2cdffc080958",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 29,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-f52c28c56860",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [
+        "tunnel",
+        "admin_portal",
+        "api_server",
+        "auth_gate",
+        "realtime_hub",
+        "sqlite_db"
+      ],
+      "moduleIds": [
+        "server"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 29,
+        "fanIn": 0,
+        "files": 3
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-44d6d33777a7",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 28,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-4ec3c232406a",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 28,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-60b8d82e1d1b",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 28,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-8287e64b454e",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 28,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-b97219b79dac",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 28,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-cf0d9ed73083",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 28,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-e451b25c5705",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 28,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-e7a96818e428",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 28,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-f0e8981bc1f7",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 28,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-f2d3759d0f0f",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 28,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-1c5839ed7195",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "floorplan"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 28,
+        "fanIn": 0,
+        "files": 3
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-7c32c1def1cb",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "floorplan"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 28,
+        "fanIn": 0,
+        "files": 3
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-056cb87172ce",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 27,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-11d753db94d5",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 27,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-2827eab2c030",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 27,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-329b4713fe6e",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 27,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-52b0b5c1fe1b",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 27,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-971cce9e73e6",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 27,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-b46d451b9e1b",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 27,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-b79c0c300df7",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 27,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-bcf8d76ee642",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 27,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-5364bf492774",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 26,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-6a3d240953e4",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 26,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-a2fd30e44563",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 26,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-bcb06c7bf9f1",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 26,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-cd956d87aee1",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 26,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-cea2e0cd9bf7",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 26,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-01178e4af7f2",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 25,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-0f14d57c93b5",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 25,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-46609485b979",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 25,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-51a25a166fb5",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 25,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-8b60284a8710",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 25,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-94d44408aca7",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 25,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-a4e03991a9ba",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 25,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-a5e3c6c2202b",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 25,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-b8832c6937b1",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 25,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-db173e7264e4",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 25,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-55cf75646a35",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 19,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-f6fa3d4605d8",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 19,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-bd241bc160a0",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 18,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-ea21b67d940a",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 18,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-7d8a7dd24d27",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-ac040bee954b",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-4f02ec52c52a",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 12,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-9a43403785ac",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 12,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-9d69aabbc31c",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 12,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-c7071d2480d0",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 12,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-16bae434661d",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 8,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-99ae01d99335",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 8,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COUP-583cda131b29",
+      "code": "coupling/concentration",
+      "severity": "warning",
+      "componentIds": [
+        "web_spa"
+      ],
+      "moduleIds": [
+        "src-context"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 0,
+        "fanIn": 3,
+        "files": 1
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COUP-0f45d64e2fe5",
+      "code": "coupling/concentration",
+      "severity": "warning",
+      "componentIds": [
+        "modules"
+      ],
+      "moduleIds": [
+        "src-components"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 0,
+        "fanIn": 1,
+        "files": 21
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COUP-34dc23aeccd8",
+      "code": "coupling/concentration",
+      "severity": "warning",
+      "componentIds": [
+        "modules"
+      ],
+      "moduleIds": [
+        "src-components"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 0,
+        "fanIn": 1,
+        "files": 21
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COUP-cf8e5a80e95a",
+      "code": "coupling/concentration",
+      "severity": "warning",
+      "componentIds": [
+        "modules"
+      ],
+      "moduleIds": [
+        "src-components"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 0,
+        "fanIn": 1,
+        "files": 21
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COUP-3f6f64c14690",
+      "code": "coupling/import-cycle",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 0,
+        "fanIn": 0,
+        "files": 9
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COUP-f1fc7e2960d9",
+      "code": "coupling/import-cycle",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 0,
+        "fanIn": 0,
+        "files": 9
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-6a28ab0278cb",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 24,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-735cbbf75aaa",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 24,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-a3ce985bd266",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 24,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-c2471b91319d",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 24,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-19baa30f2023",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 23,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-22dd06dd15cd",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 23,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-32a1d4981e1f",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 23,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-3b42a32ed678",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 23,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-6079940e51c8",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 23,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-6195b4903739",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 23,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-6af3afe79586",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 23,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-8750b49aafe7",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 23,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-b865332c4670",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 23,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-cd77db2adba2",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 23,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-115680b31472",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 22,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-45080abb6e78",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 22,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-5f0fb0fd1ff3",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 22,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-6421d53a3f2c",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 22,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-8fc20c361d79",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 22,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-a5c4c131a650",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 22,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-ab0517afbe56",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 22,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-adac6555034b",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 22,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-ca84a7165a55",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 22,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-d85209cb7078",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 22,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-fb19bbefdc0d",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 22,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-ff809ca42a83",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 22,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-a07054cebc13",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [
+        "modules"
+      ],
+      "moduleIds": [
+        "src-components"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 21,
+        "fanIn": 1,
+        "files": 21
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-22a525b4d507",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 21,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-25327559dca6",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 21,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-370aa4e7d6f6",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 21,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-74c6edd09222",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 21,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-ae9c9b9ba392",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 21,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-d4efedd7abd2",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 21,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-955322afc0c5",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [
+        "modules"
+      ],
+      "moduleIds": [
+        "src-components"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 20,
+        "fanIn": 1,
+        "files": 21
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-07ce303a250a",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 20,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-605de042d6b0",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 20,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-93993aea45ef",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 20,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-b85889c2f9ef",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 20,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-ccace9dcd187",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 20,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-d881104e1028",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 20,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-bafaee42700c",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [
+        "tunnel",
+        "admin_portal",
+        "api_server",
+        "auth_gate",
+        "realtime_hub",
+        "sqlite_db"
+      ],
+      "moduleIds": [
+        "server"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 20,
+        "fanIn": 0,
+        "files": 3
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-3a3a39af3a45",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [
+        "web_spa"
+      ],
+      "moduleIds": [
+        "src-context"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 19,
+        "fanIn": 3,
+        "files": 1
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-dde768170ed2",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [
+        "web_spa",
+        "modules",
+        "admin_portal"
+      ],
+      "moduleIds": [
+        "src-hooks"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 19,
+        "fanIn": 1,
+        "files": 1
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-034d2dea23ca",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 19,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-0812dfe92ee1",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 19,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-1d4a3025f107",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 19,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-1d80713556b8",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 19,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-37f4d0992b11",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 19,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-5161610265de",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 19,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-72b387431f83",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 19,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-b595633e0148",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 19,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-c74114d3c0f8",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 19,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-ca016126d36c",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 19,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-caa028d5f253",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 19,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-e44a1a8d2244",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 19,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-dd5c0648be89",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [
+        "tunnel",
+        "admin_portal",
+        "api_server",
+        "auth_gate",
+        "realtime_hub",
+        "sqlite_db"
+      ],
+      "moduleIds": [
+        "server"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 19,
+        "fanIn": 0,
+        "files": 3
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-f126919e929d",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "floorplan"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 19,
+        "fanIn": 0,
+        "files": 3
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-ec4d71b8e865",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [
+        "tunnel"
+      ],
+      "moduleIds": [
+        "src-utils"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 18,
+        "fanIn": 4,
+        "files": 8
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-055a993a2cc0",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [
+        "web_spa"
+      ],
+      "moduleIds": [
+        "src-context"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 18,
+        "fanIn": 3,
+        "files": 1
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-8010cbc51261",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [
+        "modules"
+      ],
+      "moduleIds": [
+        "src-components"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 18,
+        "fanIn": 1,
+        "files": 21
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-0a3178b2ce1e",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 18,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-20379db59a19",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 18,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-2a15febfd242",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 18,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-3308b156fb29",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 18,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-4b812652e794",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 18,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-559476a58b4b",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 18,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-6c60d390137b",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 18,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-97fb7e99824e",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 18,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-9bdef25bd01a",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 18,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-a290b308a288",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 18,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-d3701282dda2",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 18,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-ff1a6cfa3401",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 18,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-d3e34e6e5ece",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "floorplan"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 18,
+        "fanIn": 0,
+        "files": 3
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-dccbc779d6e2",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [
+        "tunnel",
+        "admin_portal",
+        "api_server",
+        "auth_gate",
+        "realtime_hub",
+        "sqlite_db"
+      ],
+      "moduleIds": [
+        "server"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 18,
+        "fanIn": 0,
+        "files": 3
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-7000fc2f7c27",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [
+        "web_spa"
+      ],
+      "moduleIds": [
+        "src-context"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 17,
+        "fanIn": 3,
+        "files": 1
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-125b5e3626b5",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 17,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-1280a6d3d8e3",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 17,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-1b08e7fc5fae",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 17,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-406a2371f40d",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 17,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-48e716af0a2c",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 17,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-78124166a1ff",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 17,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-b3c93469ecad",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 17,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-bea6250f8a75",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 17,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-cf85574f4584",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 17,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-e5da605686d2",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 17,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-e68b636f7dbf",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 17,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-fa0883861e0d",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 17,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-6fa22f8b1da2",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [
+        "modules"
+      ],
+      "moduleIds": [
+        "src-components"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 16,
+        "fanIn": 1,
+        "files": 21
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-4033c02489fb",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 16,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-462ffd2ad9f7",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 16,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-50a995774d12",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 16,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-5b1e70a96e6b",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 16,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-76e5a87b70e6",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 16,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-7b214764debb",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 16,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-97e4171ef0f3",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 16,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-b6ab0d39cc50",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 16,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-d5346801ec91",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 16,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-e24213877be4",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 16,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-f39eb3d7adf5",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 16,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-f6a3723ef6bf",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 16,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-f8157b1c1f91",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 16,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-f9e19c9223bd",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 16,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-007f531e6ba8",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-0486a7a4697c",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-0678109b2a0a",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-1b6d064342d3",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-27bf93569348",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-2aac35ebb6dc",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-2c793b935430",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-32e5d758c987",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-39ffd4b25875",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-3ed5755b9d59",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-4416e4c5ac3f",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-4507dd9c9211",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-4c4a7863c05d",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-500b4d67b063",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-54fae9f310df",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-56cf0ae3e63d",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-74963b283721",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-89da90909776",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-8b08c2ec03b1",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-93855331f64b",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-9c111bc2ff94",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-9d3e1db3d526",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-a98ffc18686e",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-b52e061f196f",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-d505934688ff",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-f03de4262cbe",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-f63b9f9ad1ec",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-f68e3397f9b9",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-1005166fba54",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "floorplan"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 3
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-4f8e42cf84ed",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "floorplan"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 0,
+        "files": 3
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-2c892b280624",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 14,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-fc1a65ca629a",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 14,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-28b7cf6f28a4",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 13,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-d14132366996",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 13,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-61405ef85a05",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "android-app-src-main"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 10,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-dc659b33d2a5",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "ios-app"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 10,
+        "fanIn": 0,
+        "files": 15
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COUP-b290c756353b",
+      "code": "coupling/internal-leak",
+      "severity": "info",
+      "componentIds": [
+        "tunnel"
+      ],
+      "moduleIds": [
+        "src-utils"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 0,
+        "fanIn": 4,
+        "files": 8
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COUP-9cba5b4e4de2",
+      "code": "coupling/internal-leak",
+      "severity": "info",
+      "componentIds": [
+        "modules"
+      ],
+      "moduleIds": [
+        "src-components"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 0,
+        "fanIn": 1,
+        "files": 21
+      },
+      "relatedIds": [],
+      "status": "open"
+    }
+  ],
+  "coverage": {
+    "language": "ts",
+    "adapter": "typescript@5.9.3",
+    "files": {
+      "analyzed": 75,
+      "excludedByRole": 1,
+      "excludedRoles": [
+        "generated",
+        "test"
+      ],
+      "excludePatterns": [
+        "**/node_modules/**",
+        "**/dist/**",
+        "**/build/**",
+        "**/target/**/*.java",
+        "**/coverage/**",
+        "**/*.d.ts",
+        "**/venv/**",
+        "**/venv-*/**",
+        "**/.venv/**",
+        "**/site-packages/**",
+        "**/__pycache__/**",
+        "**/.pytest_cache/**",
+        "**/.git/**",
+        "**/_archive/**"
+      ],
+      "parseErrors": []
+    },
+    "otherLanguages": [
+      {
+        "adapter": "py",
+        "files": 1
+      },
+      {
+        "adapter": "java",
+        "files": 3
+      }
+    ],
+    "unresolved": {
+      "external": 76,
+      "outside": 0,
+      "unknown": 1,
+      "opaque": 0
+    },
+    "rules": {
+      "run": [
+        "coupling/import-cycle",
+        "coupling/cycle",
+        "coupling/hub",
+        "coupling/concentration",
+        "coupling/internal-leak",
+        "complexity/function"
+      ],
+      "suppressed": []
+    },
+    "unmappedModules": [
+      "android-app-src-main",
+      "floorplan",
+      "ios-app",
+      "public",
+      "scripts",
+      "vite-config"
+    ],
+    "ambiguousModules": [
+      {
+        "id": "server",
+        "components": [
+          "admin_portal",
+          "api_server",
+          "auth_gate",
+          "realtime_hub",
+          "sqlite_db",
+          "tunnel"
+        ]
+      },
+      {
+        "id": "src",
+        "components": [
+          "admin_portal",
+          "modules",
+          "web_spa"
+        ]
+      },
+      {
+        "id": "src-data",
+        "components": [
+          "admin_portal",
+          "modules",
+          "web_spa"
+        ]
+      },
+      {
+        "id": "src-hooks",
+        "components": [
+          "admin_portal",
+          "modules",
+          "web_spa"
+        ]
+      },
+      {
+        "id": "src-types",
+        "components": [
+          "admin_portal",
+          "modules",
+          "web_spa"
+        ]
+      }
+    ],
+    "boundaries": null,
+    "duplicates": null
+  }
+}

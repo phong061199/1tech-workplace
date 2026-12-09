@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "ae690951-3e86-43ee-841a-4c19a9154834",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "D:\\DUAN\\1Office\\.archify\\architecture-1tech-workplace\\candidate.json",
+  "output": "D:\\DUAN\\1Office\\docs\\architecture\\1tech-architecture.html",
+  "specification": {
+    "sha256": "683d5503602d4ea4712f3a5edaa054ff6126a126e2e6775f0875915376a22ada",
+    "bytes": 10198
+  },
+  "artifact": {
+    "sha256": "201eedea4796b9f2364eb04e6e2aab2a8c94cf727843212062e40c26c5d2f370",
+    "bytes": 968093
+  }
+}

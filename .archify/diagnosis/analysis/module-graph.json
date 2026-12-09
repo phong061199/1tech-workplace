@@ -1,0 +1,611 @@
+{
+  "schema_version": 1,
+  "repository": {
+    "revision": null,
+    "baseRevision": "e8c62860f33ca7757b9a8200e03da032272bb8e3",
+    "sourceKind": "working-tree",
+    "root": ".",
+    "url": "https://github.com/emasiIT/2office-workplace.git",
+    "language": "ts",
+    "adapter": "typescript@5.9.3",
+    "adapterRevision": 30,
+    "snapshotId": "aed710f3e21ad4837bb8ce221f2ef358e00d0ef98d77e2827854a55b159e55f1"
+  },
+  "grouping": {
+    "depth": 2,
+    "packageBoundaries": true,
+    "groups": []
+  },
+  "excluded": {
+    "roles": [
+      "generated",
+      "test"
+    ],
+    "files": 1
+  },
+  "modules": [
+    {
+      "id": "capacitor-config",
+      "label": "capacitor.config.ts",
+      "path": "",
+      "files": 1,
+      "loc": 22,
+      "fanIn": 0,
+      "fanOut": 0,
+      "instability": null,
+      "entry": [
+        "capacitor.config.ts"
+      ]
+    },
+    {
+      "id": "public",
+      "label": "public",
+      "path": "public",
+      "files": 1,
+      "loc": 70,
+      "fanIn": 0,
+      "fanOut": 0,
+      "instability": null,
+      "entry": [
+        "public/sw.js"
+      ]
+    },
+    {
+      "id": "scripts",
+      "label": "scripts",
+      "path": "scripts",
+      "files": 1,
+      "loc": 55,
+      "fanIn": 0,
+      "fanOut": 0,
+      "instability": null,
+      "entry": [
+        "scripts/run-tests.mjs"
+      ]
+    },
+    {
+      "id": "server",
+      "label": "server",
+      "path": "server",
+      "files": 3,
+      "loc": 1595,
+      "fanIn": 0,
+      "fanOut": 0,
+      "instability": null,
+      "entry": [
+        "server/index.mjs",
+        "server/db.mjs",
+        "server/devRunner.mjs"
+      ]
+    },
+    {
+      "id": "src",
+      "label": "src",
+      "path": "src",
+      "files": 2,
+      "loc": 144,
+      "fanIn": 0,
+      "fanOut": 3,
+      "instability": 1,
+      "entry": [
+        "src/main.tsx",
+        "src/App.tsx"
+      ]
+    },
+    {
+      "id": "src-components",
+      "label": "src/components",
+      "path": "src/components",
+      "files": 21,
+      "loc": 15683,
+      "fanIn": 1,
+      "fanOut": 4,
+      "instability": 0.8,
+      "entry": [
+        "src/components/admin/ItAdminPortal.tsx",
+        "src/components/auth/LoginCard.tsx",
+        "src/components/bi/BiWorkspace.tsx"
+      ]
+    },
+    {
+      "id": "src-context",
+      "label": "src/context",
+      "path": "src/context",
+      "files": 1,
+      "loc": 2954,
+      "fanIn": 3,
+      "fanOut": 3,
+      "instability": 0.5,
+      "entry": [
+        "src/context/AppContext.tsx"
+      ]
+    },
+    {
+      "id": "src-data",
+      "label": "src/data",
+      "path": "src/data",
+      "files": 1,
+      "loc": 1358,
+      "fanIn": 1,
+      "fanOut": 1,
+      "instability": 0.5,
+      "entry": [
+        "src/data/seedData.ts"
+      ]
+    },
+    {
+      "id": "src-hooks",
+      "label": "src/hooks",
+      "path": "src/hooks",
+      "files": 1,
+      "loc": 1157,
+      "fanIn": 1,
+      "fanOut": 3,
+      "instability": 0.75,
+      "entry": [
+        "src/hooks/useCallMedia.ts"
+      ]
+    },
+    {
+      "id": "src-types",
+      "label": "src/types",
+      "path": "src/types",
+      "files": 1,
+      "loc": 474,
+      "fanIn": 5,
+      "fanOut": 0,
+      "instability": 0,
+      "entry": [
+        "src/types/index.ts"
+      ]
+    },
+    {
+      "id": "src-utils",
+      "label": "src/utils",
+      "path": "src/utils",
+      "files": 8,
+      "loc": 1088,
+      "fanIn": 4,
+      "fanOut": 1,
+      "instability": 0.2,
+      "entry": [
+        "src/utils/dateUtils.ts",
+        "src/utils/apiClient.ts",
+        "src/utils/exportExcel.ts"
+      ]
+    },
+    {
+      "id": "vite-config",
+      "label": "vite.config.ts",
+      "path": "",
+      "files": 1,
+      "loc": 71,
+      "fanIn": 0,
+      "fanOut": 0,
+      "instability": null,
+      "entry": [
+        "vite.config.ts"
+      ]
+    }
+  ],
+  "fileModules": {
+    "capacitor.config.ts": "capacitor-config",
+    "public/sw.js": "public",
+    "scripts/run-tests.mjs": "scripts",
+    "server/db.mjs": "server",
+    "server/devRunner.mjs": "server",
+    "server/index.mjs": "server",
+    "src/App.tsx": "src",
+    "src/components/admin/ItAdminPortal.tsx": "src-components",
+    "src/components/auth/LoginCard.tsx": "src-components",
+    "src/components/bi/BiWorkspace.tsx": "src-components",
+    "src/components/chat/CallOverlayModal.tsx": "src-components",
+    "src/components/chat/ChatWorkspace.tsx": "src-components",
+    "src/components/common/Avatar.tsx": "src-components",
+    "src/components/common/FormattedContent.tsx": "src-components",
+    "src/components/common/Modal.tsx": "src-components",
+    "src/components/common/SmartAlertsModal.tsx": "src-components",
+    "src/components/common/UserProfileModal.tsx": "src-components",
+    "src/components/crm/CrmWorkspace.tsx": "src-components",
+    "src/components/hrm/AttendanceCheckModal.tsx": "src-components",
+    "src/components/hrm/HrmWorkspace.tsx": "src-components",
+    "src/components/hrm/PayrollSection.tsx": "src-components",
+    "src/components/layout/AppShell.tsx": "src-components",
+    "src/components/nocode/NoCodeWorkspace.tsx": "src-components",
+    "src/components/social/GroupsView.tsx": "src-components",
+    "src/components/social/PostCard.tsx": "src-components",
+    "src/components/social/PostComposer.tsx": "src-components",
+    "src/components/social/SocialWorkspace.tsx": "src-components",
+    "src/components/work/WorkWorkspace.tsx": "src-components",
+    "src/context/AppContext.tsx": "src-context",
+    "src/data/seedData.ts": "src-data",
+    "src/hooks/useCallMedia.ts": "src-hooks",
+    "src/main.tsx": "src",
+    "src/types/index.ts": "src-types",
+    "src/utils/apiClient.ts": "src-utils",
+    "src/utils/callAudio.ts": "src-utils",
+    "src/utils/dateUtils.ts": "src-utils",
+    "src/utils/exportExcel.ts": "src-utils",
+    "src/utils/geolocation.ts": "src-utils",
+    "src/utils/payroll.ts": "src-utils",
+    "src/utils/pushNotifications.ts": "src-utils",
+    "src/utils/textSearch.ts": "src-utils",
+    "vite.config.ts": "vite-config"
+  },
+  "edges": [
+    {
+      "from": "src",
+      "to": "src-components",
+      "weight": 10,
+      "kinds": {
+        "dynamic": 8,
+        "eager": 2,
+        "lazy": 8,
+        "static": 2
+      },
+      "evidence": [
+        {
+          "file": "src/App.tsx",
+          "line": 3,
+          "to": "src/components/layout/AppShell.tsx"
+        },
+        {
+          "file": "src/App.tsx",
+          "line": 4,
+          "to": "src/components/auth/LoginCard.tsx"
+        },
+        {
+          "file": "src/App.tsx",
+          "line": 7,
+          "to": "src/components/social/SocialWorkspace.tsx",
+          "lazy": true,
+          "deferred": true
+        },
+        {
+          "file": "src/App.tsx",
+          "line": 10,
+          "to": "src/components/chat/ChatWorkspace.tsx",
+          "lazy": true,
+          "deferred": true
+        },
+        {
+          "file": "src/App.tsx",
+          "line": 12,
+          "to": "src/components/work/WorkWorkspace.tsx",
+          "lazy": true,
+          "deferred": true
+        }
+      ]
+    },
+    {
+      "from": "src",
+      "to": "src-context",
+      "weight": 1,
+      "kinds": {
+        "eager": 1,
+        "static": 1
+      },
+      "evidence": [
+        {
+          "file": "src/App.tsx",
+          "line": 2,
+          "to": "src/context/AppContext.tsx"
+        }
+      ]
+    },
+    {
+      "from": "src",
+      "to": "src-utils",
+      "weight": 1,
+      "kinds": {
+        "eager": 1,
+        "static": 1
+      },
+      "evidence": [
+        {
+          "file": "src/main.tsx",
+          "line": 5,
+          "to": "src/utils/apiClient.ts"
+        }
+      ]
+    },
+    {
+      "from": "src-components",
+      "to": "src-context",
+      "weight": 18,
+      "kinds": {
+        "eager": 18,
+        "static": 18
+      },
+      "evidence": [
+        {
+          "file": "src/components/admin/ItAdminPortal.tsx",
+          "line": 38,
+          "to": "src/context/AppContext.tsx"
+        },
+        {
+          "file": "src/components/auth/LoginCard.tsx",
+          "line": 3,
+          "to": "src/context/AppContext.tsx"
+        },
+        {
+          "file": "src/components/bi/BiWorkspace.tsx",
+          "line": 19,
+          "to": "src/context/AppContext.tsx"
+        },
+        {
+          "file": "src/components/chat/CallOverlayModal.tsx",
+          "line": 23,
+          "to": "src/context/AppContext.tsx"
+        },
+        {
+          "file": "src/components/chat/ChatWorkspace.tsx",
+          "line": 26,
+          "to": "src/context/AppContext.tsx"
+        }
+      ]
+    },
+    {
+      "from": "src-components",
+      "to": "src-hooks",
+      "weight": 1,
+      "kinds": {
+        "eager": 1,
+        "static": 1
+      },
+      "evidence": [
+        {
+          "file": "src/components/chat/CallOverlayModal.tsx",
+          "line": 24,
+          "to": "src/hooks/useCallMedia.ts"
+        }
+      ]
+    },
+    {
+      "from": "src-components",
+      "to": "src-types",
+      "weight": 15,
+      "kinds": {
+        "eager": 15,
+        "static": 15
+      },
+      "evidence": [
+        {
+          "file": "src/components/admin/ItAdminPortal.tsx",
+          "line": 40,
+          "to": "src/types/index.ts"
+        },
+        {
+          "file": "src/components/chat/ChatWorkspace.tsx",
+          "line": 27,
+          "to": "src/types/index.ts"
+        },
+        {
+          "file": "src/components/common/Avatar.tsx",
+          "line": 2,
+          "to": "src/types/index.ts"
+        },
+        {
+          "file": "src/components/common/FormattedContent.tsx",
+          "line": 2,
+          "to": "src/types/index.ts"
+        },
+        {
+          "file": "src/components/common/SmartAlertsModal.tsx",
+          "line": 4,
+          "to": "src/types/index.ts"
+        }
+      ]
+    },
+    {
+      "from": "src-components",
+      "to": "src-utils",
+      "weight": 20,
+      "kinds": {
+        "eager": 20,
+        "static": 20
+      },
+      "evidence": [
+        {
+          "file": "src/components/admin/ItAdminPortal.tsx",
+          "line": 39,
+          "to": "src/utils/apiClient.ts"
+        },
+        {
+          "file": "src/components/auth/LoginCard.tsx",
+          "line": 4,
+          "to": "src/utils/apiClient.ts"
+        },
+        {
+          "file": "src/components/bi/BiWorkspace.tsx",
+          "line": 20,
+          "to": "src/utils/exportExcel.ts"
+        },
+        {
+          "file": "src/components/chat/CallOverlayModal.tsx",
+          "line": 25,
+          "to": "src/utils/callAudio.ts"
+        },
+        {
+          "file": "src/components/chat/ChatWorkspace.tsx",
+          "line": 28,
+          "to": "src/utils/dateUtils.ts"
+        }
+      ]
+    },
+    {
+      "from": "src-context",
+      "to": "src-data",
+      "weight": 1,
+      "kinds": {
+        "eager": 1,
+        "static": 1
+      },
+      "evidence": [
+        {
+          "file": "src/context/AppContext.tsx",
+          "line": 41,
+          "to": "src/data/seedData.ts"
+        }
+      ]
+    },
+    {
+      "from": "src-context",
+      "to": "src-types",
+      "weight": 1,
+      "kinds": {
+        "eager": 1,
+        "static": 1
+      },
+      "evidence": [
+        {
+          "file": "src/context/AppContext.tsx",
+          "line": 2,
+          "to": "src/types/index.ts"
+        }
+      ]
+    },
+    {
+      "from": "src-context",
+      "to": "src-utils",
+      "weight": 5,
+      "kinds": {
+        "eager": 5,
+        "static": 5
+      },
+      "evidence": [
+        {
+          "file": "src/context/AppContext.tsx",
+          "line": 66,
+          "to": "src/utils/apiClient.ts"
+        },
+        {
+          "file": "src/context/AppContext.tsx",
+          "line": 67,
+          "to": "src/utils/pushNotifications.ts"
+        },
+        {
+          "file": "src/context/AppContext.tsx",
+          "line": 68,
+          "to": "src/utils/callAudio.ts"
+        },
+        {
+          "file": "src/context/AppContext.tsx",
+          "line": 69,
+          "to": "src/utils/dateUtils.ts"
+        },
+        {
+          "file": "src/context/AppContext.tsx",
+          "line": 70,
+          "to": "src/utils/geolocation.ts"
+        }
+      ]
+    },
+    {
+      "from": "src-data",
+      "to": "src-types",
+      "weight": 1,
+      "kinds": {
+        "eager": 1,
+        "static": 1
+      },
+      "evidence": [
+        {
+          "file": "src/data/seedData.ts",
+          "line": 1,
+          "to": "src/types/index.ts"
+        }
+      ]
+    },
+    {
+      "from": "src-hooks",
+      "to": "src-context",
+      "weight": 1,
+      "kinds": {
+        "eager": 1,
+        "static": 1
+      },
+      "evidence": [
+        {
+          "file": "src/hooks/useCallMedia.ts",
+          "line": 2,
+          "to": "src/context/AppContext.tsx"
+        }
+      ]
+    },
+    {
+      "from": "src-hooks",
+      "to": "src-types",
+      "weight": 1,
+      "kinds": {
+        "eager": 1,
+        "static": 1
+      },
+      "evidence": [
+        {
+          "file": "src/hooks/useCallMedia.ts",
+          "line": 3,
+          "to": "src/types/index.ts"
+        }
+      ]
+    },
+    {
+      "from": "src-hooks",
+      "to": "src-utils",
+      "weight": 2,
+      "kinds": {
+        "eager": 2,
+        "static": 2
+      },
+      "evidence": [
+        {
+          "file": "src/hooks/useCallMedia.ts",
+          "line": 4,
+          "to": "src/utils/apiClient.ts"
+        },
+        {
+          "file": "src/hooks/useCallMedia.ts",
+          "line": 5,
+          "to": "src/utils/callAudio.ts"
+        }
+      ]
+    },
+    {
+      "from": "src-utils",
+      "to": "src-types",
+      "weight": 4,
+      "kinds": {
+        "eager": 4,
+        "static": 4
+      },
+      "evidence": [
+        {
+          "file": "src/utils/exportExcel.ts",
+          "line": 1,
+          "to": "src/types/index.ts"
+        },
+        {
+          "file": "src/utils/geolocation.ts",
+          "line": 1,
+          "to": "src/types/index.ts"
+        },
+        {
+          "file": "src/utils/payroll.ts",
+          "line": 1,
+          "to": "src/types/index.ts"
+        },
+        {
+          "file": "src/utils/textSearch.ts",
+          "line": 1,
+          "to": "src/types/index.ts"
+        }
+      ]
+    }
+  ],
+  "unresolved": {
+    "external": 66,
+    "outside": 0,
+    "unknown": 1,
+    "opaque": 0
+  }
+}

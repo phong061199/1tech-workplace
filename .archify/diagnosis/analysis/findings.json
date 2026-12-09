@@ -1,0 +1,2419 @@
+{
+  "schema_version": 1,
+  "repository": {
+    "revision": null,
+    "baseRevision": "e8c62860f33ca7757b9a8200e03da032272bb8e3",
+    "sourceKind": "working-tree",
+    "root": ".",
+    "url": "https://github.com/emasiIT/2office-workplace.git",
+    "language": "ts",
+    "adapter": "typescript@5.9.3",
+    "adapterRevision": 30,
+    "snapshotId": "aed710f3e21ad4837bb8ce221f2ef358e00d0ef98d77e2827854a55b159e55f1"
+  },
+  "rules": [
+    "coupling/import-cycle",
+    "coupling/cycle",
+    "coupling/hub",
+    "coupling/concentration",
+    "coupling/internal-leak",
+    "complexity/function"
+  ],
+  "summary": {
+    "errors": 0,
+    "warnings": 26,
+    "info": 15,
+    "suppressed": 0
+  },
+  "analysis": {
+    "analyzer": {
+      "name": "@archify/code-analysis",
+      "version": "0.1.0-dev.1"
+    },
+    "language": "ts",
+    "adapter": "typescript@5.9.3",
+    "adapterRevision": 30,
+    "configDigest": "dbf9e8bbe988fb63f5ad34d81fc52f017a2610dca5900e279669b9392bf94508",
+    "ruleVersions": {
+      "complexity/function": 1,
+      "coupling/concentration": 1,
+      "coupling/cycle": 2,
+      "coupling/hub": 1,
+      "coupling/import-cycle": 3,
+      "coupling/internal-leak": 1
+    },
+    "tsProjects": [
+      {
+        "config": null,
+        "optionsDigest": "9167281fd736d5b33fbf5d47ebaf96e43bc05c1e45b269faf80a3020c23a13fd",
+        "files": [
+          "capacitor.config.ts",
+          "public/sw.js",
+          "scripts/run-tests.mjs",
+          "server/db.mjs",
+          "server/devRunner.mjs",
+          "server/index.mjs",
+          "tests/payroll.test.ts",
+          "vite.config.ts"
+        ],
+        "members": [
+          "capacitor.config.ts",
+          "public/sw.js",
+          "scripts/run-tests.mjs",
+          "server/db.mjs",
+          "server/devRunner.mjs",
+          "server/index.mjs",
+          "src/data/seedData.ts",
+          "src/types/index.ts",
+          "src/utils/dateUtils.ts",
+          "src/utils/payroll.ts",
+          "tests/payroll.test.ts",
+          "vite.config.ts"
+        ],
+        "sdkIndex": 0,
+        "sdkVersion": "5.9.3"
+      },
+      {
+        "config": "tsconfig.json",
+        "optionsDigest": "93747e323e31a941822202bc053d4df0a0d28969443f76925c2a73d53bc064d9",
+        "selectionDigest": "f3a7a6f7089b2ba142b04e38e73af1346eb2c93dce599e80327d6ef5e3d7e93e",
+        "files": [
+          "src/App.tsx",
+          "src/components/admin/ItAdminPortal.tsx",
+          "src/components/auth/LoginCard.tsx",
+          "src/components/bi/BiWorkspace.tsx",
+          "src/components/chat/CallOverlayModal.tsx",
+          "src/components/chat/ChatWorkspace.tsx",
+          "src/components/common/Avatar.tsx",
+          "src/components/common/FormattedContent.tsx",
+          "src/components/common/Modal.tsx",
+          "src/components/common/SmartAlertsModal.tsx",
+          "src/components/common/UserProfileModal.tsx",
+          "src/components/crm/CrmWorkspace.tsx",
+          "src/components/hrm/AttendanceCheckModal.tsx",
+          "src/components/hrm/HrmWorkspace.tsx",
+          "src/components/hrm/PayrollSection.tsx",
+          "src/components/layout/AppShell.tsx",
+          "src/components/nocode/NoCodeWorkspace.tsx",
+          "src/components/social/GroupsView.tsx",
+          "src/components/social/PostCard.tsx",
+          "src/components/social/PostComposer.tsx",
+          "src/components/social/SocialWorkspace.tsx",
+          "src/components/work/WorkWorkspace.tsx",
+          "src/context/AppContext.tsx",
+          "src/data/seedData.ts",
+          "src/hooks/useCallMedia.ts",
+          "src/main.tsx",
+          "src/types/index.ts",
+          "src/utils/apiClient.ts",
+          "src/utils/callAudio.ts",
+          "src/utils/dateUtils.ts",
+          "src/utils/exportExcel.ts",
+          "src/utils/geolocation.ts",
+          "src/utils/payroll.ts",
+          "src/utils/pushNotifications.ts",
+          "src/utils/textSearch.ts"
+        ],
+        "members": [
+          "src/App.tsx",
+          "src/components/admin/ItAdminPortal.tsx",
+          "src/components/auth/LoginCard.tsx",
+          "src/components/bi/BiWorkspace.tsx",
+          "src/components/chat/CallOverlayModal.tsx",
+          "src/components/chat/ChatWorkspace.tsx",
+          "src/components/common/Avatar.tsx",
+          "src/components/common/FormattedContent.tsx",
+          "src/components/common/Modal.tsx",
+          "src/components/common/SmartAlertsModal.tsx",
+          "src/components/common/UserProfileModal.tsx",
+          "src/components/crm/CrmWorkspace.tsx",
+          "src/components/hrm/AttendanceCheckModal.tsx",
+          "src/components/hrm/HrmWorkspace.tsx",
+          "src/components/hrm/PayrollSection.tsx",
+          "src/components/layout/AppShell.tsx",
+          "src/components/nocode/NoCodeWorkspace.tsx",
+          "src/components/social/GroupsView.tsx",
+          "src/components/social/PostCard.tsx",
+          "src/components/social/PostComposer.tsx",
+          "src/components/social/SocialWorkspace.tsx",
+          "src/components/work/WorkWorkspace.tsx",
+          "src/context/AppContext.tsx",
+          "src/data/seedData.ts",
+          "src/hooks/useCallMedia.ts",
+          "src/main.tsx",
+          "src/types/index.ts",
+          "src/utils/apiClient.ts",
+          "src/utils/callAudio.ts",
+          "src/utils/dateUtils.ts",
+          "src/utils/exportExcel.ts",
+          "src/utils/geolocation.ts",
+          "src/utils/payroll.ts",
+          "src/utils/pushNotifications.ts",
+          "src/utils/textSearch.ts"
+        ],
+        "sdkIndex": 0,
+        "sdkVersion": "5.9.3"
+      }
+    ],
+    "tsSdks": [
+      {
+        "version": "5.9.3",
+        "source": "bundled",
+        "status": "fallback",
+        "packagePath": null
+      }
+    ],
+    "coverage": {
+      "files": 42,
+      "excludedRoles": [
+        "generated",
+        "test"
+      ],
+      "parseErrors": []
+    }
+  },
+  "diagnostics": [
+    {
+      "id": "COMP-dccbc779d6e2",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "authenticateEmployeeInDb in server/db.mjs has cyclomatic complexity 18 (51 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "server/db.mjs",
+        "function": "authenticateEmployeeInDb",
+        "line": 595,
+        "endLine": 645
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 18,
+        "nesting": 1,
+        "deepestLine": 596,
+        "length": 51
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "server/db.mjs"
+        ],
+        "lines": [
+          595,
+          645
+        ],
+        "sha256": "dfd2383584a28082cbd03dd0d1792dd282a8e1a18425870dfed7f0972cfbf5a4"
+      }
+    },
+    {
+      "id": "COMP-51d53b1c4e35",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "saveFullStateToDb in server/db.mjs has cyclomatic complexity 100 (170 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "server/db.mjs",
+        "function": "saveFullStateToDb",
+        "line": 311,
+        "endLine": 480
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 100,
+        "nesting": 2,
+        "deepestLine": 319,
+        "length": 170
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "server/db.mjs"
+        ],
+        "lines": [
+          311,
+          480
+        ],
+        "sha256": "82184f7a814e160211bfb6939b21756102fedbeb40add6f8a2dde8b9b2779c68"
+      }
+    },
+    {
+      "id": "COMP-f52c28c56860",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "attachRelaySocket in server/index.mjs has cyclomatic complexity 29 (146 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "server/index.mjs",
+        "function": "attachRelaySocket",
+        "line": 687,
+        "endLine": 832
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 29,
+        "nesting": 3,
+        "deepestLine": 744,
+        "length": 146
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "server/index.mjs"
+        ],
+        "lines": [
+          687,
+          832
+        ],
+        "sha256": "767018816bd461f1f91324da28d23627ffc5c99d28e06c207b1a8ad23e01b207"
+      }
+    },
+    {
+      "id": "COMP-9025986fdc71",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "handleRequest in server/index.mjs has cyclomatic complexity 101 (316 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "server/index.mjs",
+        "function": "handleRequest",
+        "line": 345,
+        "endLine": 660
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 101,
+        "nesting": 4,
+        "deepestLine": 520,
+        "length": 316
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "server/index.mjs"
+        ],
+        "lines": [
+          345,
+          660
+        ],
+        "sha256": "bbd2f5d2753efcab19536d7db3ffa8faf262e40a1a5b21fe1e62fbd7a81b6f4b"
+      }
+    },
+    {
+      "id": "COMP-dd5c0648be89",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "isIpInWhitelist in server/index.mjs has cyclomatic complexity 19 (25 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "server/index.mjs",
+        "function": "isIpInWhitelist",
+        "line": 89,
+        "endLine": 113
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 19,
+        "nesting": 3,
+        "deepestLine": 105,
+        "length": 25
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "server/index.mjs"
+        ],
+        "lines": [
+          89,
+          113
+        ],
+        "sha256": "a1c1768c78eff2f23c910313ed3e1ff82f709e4d338542d114d111d267af3e21"
+      }
+    },
+    {
+      "id": "COMP-bafaee42700c",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "tryServeStatic in server/index.mjs has cyclomatic complexity 20 (50 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "server/index.mjs",
+        "function": "tryServeStatic",
+        "line": 294,
+        "endLine": 343
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 20,
+        "nesting": 1,
+        "deepestLine": 295,
+        "length": 50
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "server/index.mjs"
+        ],
+        "lines": [
+          294,
+          343
+        ],
+        "sha256": "1305c04295bd4eb743a8b4b004e5a6326f2e30742a0d7ccc176751ca5c4161b2"
+      }
+    },
+    {
+      "id": "COMP-2c85145995b5",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "ItAdminPortal in src/components/admin/ItAdminPortal.tsx has cyclomatic complexity 147 (2263 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/components/admin/ItAdminPortal.tsx",
+        "function": "ItAdminPortal",
+        "line": 58,
+        "endLine": 2320
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 147,
+        "nesting": 1,
+        "deepestLine": 130,
+        "length": 2263
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/components/admin/ItAdminPortal.tsx"
+        ],
+        "lines": [
+          58,
+          2320
+        ],
+        "sha256": "dde08cb2cc4706cc392d84a84f0a210b5f82bc5067c8950b04049046bb6f5d41"
+      }
+    },
+    {
+      "id": "COMP-955322afc0c5",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "LoginCard in src/components/auth/LoginCard.tsx has cyclomatic complexity 20 (304 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/components/auth/LoginCard.tsx",
+        "function": "LoginCard",
+        "line": 11,
+        "endLine": 314
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 20,
+        "nesting": 1,
+        "deepestLine": 32,
+        "length": 304
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/components/auth/LoginCard.tsx"
+        ],
+        "lines": [
+          11,
+          314
+        ],
+        "sha256": "182c1631284d78546c4068d30b1e434f43dd03782192cce3e8d11d8993ba9a3d"
+      }
+    },
+    {
+      "id": "COMP-5ca5208717d1",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "CallOverlayModal in src/components/chat/CallOverlayModal.tsx has cyclomatic complexity 100 (740 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/components/chat/CallOverlayModal.tsx",
+        "function": "CallOverlayModal",
+        "line": 34,
+        "endLine": 773
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 100,
+        "nesting": 1,
+        "deepestLine": 95,
+        "length": 740
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/components/chat/CallOverlayModal.tsx"
+        ],
+        "lines": [
+          34,
+          773
+        ],
+        "sha256": "f42181945038bf9b332fbf3dffeb0c664dc3b1d21e636780ca4d3bd81a0e0b02"
+      }
+    },
+    {
+      "id": "COMP-f99faa4c7d6d",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "ChatWorkspace in src/components/chat/ChatWorkspace.tsx has cyclomatic complexity 114 (1365 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/components/chat/ChatWorkspace.tsx",
+        "function": "ChatWorkspace",
+        "line": 33,
+        "endLine": 1397
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 114,
+        "nesting": 1,
+        "deepestLine": 104,
+        "length": 1365
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/components/chat/ChatWorkspace.tsx"
+        ],
+        "lines": [
+          33,
+          1397
+        ],
+        "sha256": "0a834f8e62023cae440779065fdc1aae10ed092eaf089884d1ef518d97550c1b"
+      }
+    },
+    {
+      "id": "COMP-a07054cebc13",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "UserProfileModal in src/components/common/UserProfileModal.tsx has cyclomatic complexity 21 (328 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/components/common/UserProfileModal.tsx",
+        "function": "UserProfileModal",
+        "line": 51,
+        "endLine": 378
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 21,
+        "nesting": 1,
+        "deepestLine": 79,
+        "length": 328
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/components/common/UserProfileModal.tsx"
+        ],
+        "lines": [
+          51,
+          378
+        ],
+        "sha256": "95c2503ca2578415682f39e0f6785fcdd32b01f63f40350aea8b11721aec5b69"
+      }
+    },
+    {
+      "id": "COMP-3eae8391114f",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "CrmWorkspace in src/components/crm/CrmWorkspace.tsx has cyclomatic complexity 53 (1650 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/components/crm/CrmWorkspace.tsx",
+        "function": "CrmWorkspace",
+        "line": 47,
+        "endLine": 1696
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 53,
+        "nesting": 1,
+        "deepestLine": 114,
+        "length": 1650
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/components/crm/CrmWorkspace.tsx"
+        ],
+        "lines": [
+          47,
+          1696
+        ],
+        "sha256": "858d4ac0e7477a81d195681951d6ca58f1b5020ee6bd01b6855c5d49f6f5d30e"
+      }
+    },
+    {
+      "id": "COMP-44e23fc6c925",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "AttendanceCheckModal in src/components/hrm/AttendanceCheckModal.tsx has cyclomatic complexity 33 (482 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/components/hrm/AttendanceCheckModal.tsx",
+        "function": "AttendanceCheckModal",
+        "line": 27,
+        "endLine": 508
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 33,
+        "nesting": 1,
+        "deepestLine": 45,
+        "length": 482
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/components/hrm/AttendanceCheckModal.tsx"
+        ],
+        "lines": [
+          27,
+          508
+        ],
+        "sha256": "560cf90cc5b2dc2fae249cab80dfe7abf315c2a30b92df36bdc3ac81cc7c7f90"
+      }
+    },
+    {
+      "id": "COMP-56a854b6a0e3",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "HrmWorkspace in src/components/hrm/HrmWorkspace.tsx has cyclomatic complexity 105 (1417 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/components/hrm/HrmWorkspace.tsx",
+        "function": "HrmWorkspace",
+        "line": 45,
+        "endLine": 1461
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 105,
+        "nesting": 2,
+        "deepestLine": 234,
+        "length": 1417
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/components/hrm/HrmWorkspace.tsx"
+        ],
+        "lines": [
+          45,
+          1461
+        ],
+        "sha256": "a21af7996832ae9b077e7e9b44318e6a6321463243db175e1a3ce872ccb75f02"
+      }
+    },
+    {
+      "id": "COMP-7033e81a6f8b",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "PayrollSection in src/components/hrm/PayrollSection.tsx has cyclomatic complexity 74 (1181 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/components/hrm/PayrollSection.tsx",
+        "function": "PayrollSection",
+        "line": 25,
+        "endLine": 1205
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 74,
+        "nesting": 2,
+        "deepestLine": 102,
+        "length": 1181
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/components/hrm/PayrollSection.tsx"
+        ],
+        "lines": [
+          25,
+          1205
+        ],
+        "sha256": "760d0a04406c8f65347069a01b5e2f89985ca12a96847055397f0a9eb8753ab5"
+      }
+    },
+    {
+      "id": "COMP-50ace2ce22ca",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "AppShell in src/components/layout/AppShell.tsx has cyclomatic complexity 40 (889 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/components/layout/AppShell.tsx",
+        "function": "AppShell",
+        "line": 66,
+        "endLine": 954
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 40,
+        "nesting": 0,
+        "deepestLine": 66,
+        "length": 889
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/components/layout/AppShell.tsx"
+        ],
+        "lines": [
+          66,
+          954
+        ],
+        "sha256": "3a9925a6b6949a69ad84e567a442a7f6181879f540aa8403761e67111ff65aa9"
+      }
+    },
+    {
+      "id": "COMP-8010cbc51261",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "GroupsView in src/components/social/GroupsView.tsx has cyclomatic complexity 18 (295 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/components/social/GroupsView.tsx",
+        "function": "GroupsView",
+        "line": 23,
+        "endLine": 317
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 18,
+        "nesting": 1,
+        "deepestLine": 49,
+        "length": 295
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/components/social/GroupsView.tsx"
+        ],
+        "lines": [
+          23,
+          317
+        ],
+        "sha256": "7b18efcd3f07c7762519def6288a011002c6565ab7b383ffd96fadba8e3cf836"
+      }
+    },
+    {
+      "id": "COMP-ed1ca1d1c078",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "PostCard in src/components/social/PostCard.tsx has cyclomatic complexity 85 (783 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/components/social/PostCard.tsx",
+        "function": "PostCard",
+        "line": 49,
+        "endLine": 831
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 85,
+        "nesting": 1,
+        "deepestLine": 317,
+        "length": 783
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/components/social/PostCard.tsx"
+        ],
+        "lines": [
+          49,
+          831
+        ],
+        "sha256": "d86facb44977cd2120827133c5d0cbdebe02f556d1f8e94021c172cc47e7b978"
+      }
+    },
+    {
+      "id": "COMP-410a46c42c79",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "PostComposer in src/components/social/PostComposer.tsx has cyclomatic complexity 38 (591 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/components/social/PostComposer.tsx",
+        "function": "PostComposer",
+        "line": 35,
+        "endLine": 625
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 38,
+        "nesting": 1,
+        "deepestLine": 67,
+        "length": 591
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/components/social/PostComposer.tsx"
+        ],
+        "lines": [
+          35,
+          625
+        ],
+        "sha256": "a3e2a2baef2cc44cd75968ec79bd9c07be013ec823fb90a2d98ec794f42a66e1"
+      }
+    },
+    {
+      "id": "COMP-6fa22f8b1da2",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "PostComposer.<locals>.handleSubmit in src/components/social/PostComposer.tsx has cyclomatic complexity 16 (56 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/components/social/PostComposer.tsx",
+        "function": "PostComposer.<locals>.handleSubmit",
+        "line": 162,
+        "endLine": 217
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 16,
+        "nesting": 1,
+        "deepestLine": 164,
+        "length": 56
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/components/social/PostComposer.tsx"
+        ],
+        "lines": [
+          162,
+          217
+        ],
+        "sha256": "c535ba365a02bafd2ae41bba3ddfda2529e1d40c26a0bab794aa3ee38a22d5fa"
+      }
+    },
+    {
+      "id": "COMP-a95c2e403255",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "SocialWorkspace in src/components/social/SocialWorkspace.tsx has cyclomatic complexity 44 (593 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/components/social/SocialWorkspace.tsx",
+        "function": "SocialWorkspace",
+        "line": 30,
+        "endLine": 622
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 44,
+        "nesting": 2,
+        "deepestLine": 115,
+        "length": 593
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/components/social/SocialWorkspace.tsx"
+        ],
+        "lines": [
+          30,
+          622
+        ],
+        "sha256": "bcdca3f0f1a1b5b364b2a527181223d53b5f96da079be1ad7cff28457f296615"
+      }
+    },
+    {
+      "id": "COMP-6123d2e4a108",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "WorkWorkspace in src/components/work/WorkWorkspace.tsx has cyclomatic complexity 75 (1158 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/components/work/WorkWorkspace.tsx",
+        "function": "WorkWorkspace",
+        "line": 42,
+        "endLine": 1199
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 75,
+        "nesting": 2,
+        "deepestLine": 117,
+        "length": 1158
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/components/work/WorkWorkspace.tsx"
+        ],
+        "lines": [
+          42,
+          1199
+        ],
+        "sha256": "302655a04d2f886f2af69e0c8a7dff495a5d60d9c315c928a8bb271eba00e89f"
+      }
+    },
+    {
+      "id": "COMP-55ee3963fab6",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "AppProvider in src/context/AppContext.tsx has cyclomatic complexity 56 (2533 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/context/AppContext.tsx",
+        "function": "AppProvider",
+        "line": 416,
+        "endLine": 2948
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 56,
+        "nesting": 2,
+        "deepestLine": 2422,
+        "length": 2533
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/context/AppContext.tsx"
+        ],
+        "lines": [
+          416,
+          2948
+        ],
+        "sha256": "ec21dcd77e1d5b5ba6b6bc66dc010df08eeab727280f0fb9bb6337eb1570cadf"
+      }
+    },
+    {
+      "id": "COMP-055a993a2cc0",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "AppProvider.<locals>.addEmployee in src/context/AppContext.tsx has cyclomatic complexity 18 (98 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/context/AppContext.tsx",
+        "function": "AppProvider.<locals>.addEmployee",
+        "line": 1347,
+        "endLine": 1444
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 18,
+        "nesting": 1,
+        "deepestLine": 1358,
+        "length": 98
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/context/AppContext.tsx"
+        ],
+        "lines": [
+          1347,
+          1444
+        ],
+        "sha256": "b35775d21974f1d6e2a87809929af64acae0d12cad98180b32e09e7c343b23bd"
+      }
+    },
+    {
+      "id": "COMP-3a3a39af3a45",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "AppProvider.<locals>.checkInTodayWithGps in src/context/AppContext.tsx has cyclomatic complexity 19 (101 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/context/AppContext.tsx",
+        "function": "AppProvider.<locals>.checkInTodayWithGps",
+        "line": 1014,
+        "endLine": 1114
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 19,
+        "nesting": 2,
+        "deepestLine": 1027,
+        "length": 101
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/context/AppContext.tsx"
+        ],
+        "lines": [
+          1014,
+          1114
+        ],
+        "sha256": "3aafb1afd829c666148d052255620d647b3f093b59d6728e56ae8b285f687bd0"
+      }
+    },
+    {
+      "id": "COMP-c05ca356bd8a",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "AppProvider.<locals>.handleSignalData in src/context/AppContext.tsx has cyclomatic complexity 54 (125 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/context/AppContext.tsx",
+        "function": "AppProvider.<locals>.handleSignalData",
+        "line": 1894,
+        "endLine": 2018
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 54,
+        "nesting": 2,
+        "deepestLine": 1901,
+        "length": 125
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/context/AppContext.tsx"
+        ],
+        "lines": [
+          1894,
+          2018
+        ],
+        "sha256": "46c6bbc3111e85641b5f1a7854ba1313d5617e314e675eaf5648975b1684ae5a"
+      }
+    },
+    {
+      "id": "COMP-f44eb0653f31",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "AppProvider.<locals>.loginWithPassword in src/context/AppContext.tsx has cyclomatic complexity 41 (173 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/context/AppContext.tsx",
+        "function": "AppProvider.<locals>.loginWithPassword",
+        "line": 1603,
+        "endLine": 1775
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 41,
+        "nesting": 4,
+        "deepestLine": 1656,
+        "length": 173
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/context/AppContext.tsx"
+        ],
+        "lines": [
+          1603,
+          1775
+        ],
+        "sha256": "561043c0f04d5a396f1b380f8eb4379a6c7f7cc3bb001674dc7a16875fdb27b4"
+      }
+    },
+    {
+      "id": "COMP-7000fc2f7c27",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "loadInitialState in src/context/AppContext.tsx has cyclomatic complexity 17 (59 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/context/AppContext.tsx",
+        "function": "loadInitialState",
+        "line": 174,
+        "endLine": 232
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 17,
+        "nesting": 2,
+        "deepestLine": 177,
+        "length": 59
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/context/AppContext.tsx"
+        ],
+        "lines": [
+          174,
+          232
+        ],
+        "sha256": "d51f126261601ae8ed2a620d0611046277ae9aebeca972e0ea6822ab3cac0388"
+      }
+    },
+    {
+      "id": "COMP-11b146d0b019",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "useCallMedia in src/hooks/useCallMedia.ts has cyclomatic complexity 78 (1142 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/hooks/useCallMedia.ts",
+        "function": "useCallMedia",
+        "line": 16,
+        "endLine": 1157
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 78,
+        "nesting": 2,
+        "deepestLine": 210,
+        "length": 1142
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/hooks/useCallMedia.ts"
+        ],
+        "lines": [
+          16,
+          1157
+        ],
+        "sha256": "93203fb0ad344756d021f2936868aeead139799316ffc03eb88a3f47c2977e4a"
+      }
+    },
+    {
+      "id": "COMP-dde768170ed2",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "useCallMedia.<locals>.initMedia in src/hooks/useCallMedia.ts has cyclomatic complexity 19 and nesting depth 5 (73 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/hooks/useCallMedia.ts",
+        "function": "useCallMedia.<locals>.initMedia",
+        "line": 98,
+        "endLine": 170
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 19,
+        "nesting": 5,
+        "deepestLine": 129,
+        "length": 73
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/hooks/useCallMedia.ts"
+        ],
+        "lines": [
+          98,
+          170
+        ],
+        "sha256": "38ac739a7bfd4312ff4e4fb276ff2630d1683a966c6d48a5bdd0700d5cdcdace"
+      }
+    },
+    {
+      "id": "COMP-3ead9fbbd329",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "useCallMedia.<locals>.processSignal in src/hooks/useCallMedia.ts has cyclomatic complexity 34 (83 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/hooks/useCallMedia.ts",
+        "function": "useCallMedia.<locals>.processSignal",
+        "line": 447,
+        "endLine": 529
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 34,
+        "nesting": 4,
+        "deepestLine": 458,
+        "length": 83
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/hooks/useCallMedia.ts"
+        ],
+        "lines": [
+          447,
+          529
+        ],
+        "sha256": "99a1cd9b2d1bf10c109ae9f420cc939a862e1a6a50b7af037215033490fc8476"
+      }
+    },
+    {
+      "id": "COMP-98b67fd981c2",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "exportAttendanceReportToExcel in src/utils/exportExcel.ts has cyclomatic complexity 39 (120 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/utils/exportExcel.ts",
+        "function": "exportAttendanceReportToExcel",
+        "line": 38,
+        "endLine": 157
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 39,
+        "nesting": 2,
+        "deepestLine": 116,
+        "length": 120
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/utils/exportExcel.ts"
+        ],
+        "lines": [
+          38,
+          157
+        ],
+        "sha256": "b4dc3317c34ff945ad59df69eacf986b9f83142db954237f6e4bf6a4a60b5053"
+      }
+    },
+    {
+      "id": "COMP-ec4d71b8e865",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "computeEmployeePayroll in src/utils/payroll.ts has cyclomatic complexity 18 (136 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/utils/payroll.ts",
+        "function": "computeEmployeePayroll",
+        "line": 194,
+        "endLine": 329
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 18,
+        "nesting": 0,
+        "deepestLine": 194,
+        "length": 136
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/utils/payroll.ts"
+        ],
+        "lines": [
+          194,
+          329
+        ],
+        "sha256": "b83171e72571b53be690662f49e1468770ee5d554c467d4c8344ae5736ef22c2"
+      }
+    },
+    {
+      "id": "COMP-a1fca8049438",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "evaluateAttendanceRecord in src/utils/payroll.ts has cyclomatic complexity 42 (89 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/utils/payroll.ts",
+        "function": "evaluateAttendanceRecord",
+        "line": 67,
+        "endLine": 155
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 42,
+        "nesting": 2,
+        "deepestLine": 126,
+        "length": 89
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/utils/payroll.ts"
+        ],
+        "lines": [
+          67,
+          155
+        ],
+        "sha256": "91e3d7fcc837c4e962e255ff957d84e5cd71c76cf2b2ffe29d0e857a8eb5b931"
+      }
+    },
+    {
+      "id": "COUP-0f45d64e2fe5",
+      "code": "coupling/concentration",
+      "dimension": "coupling",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "src/components/admin/ItAdminPortal.tsx is 2320 lines long (threshold 1500). A file this size is hard to review and to find things in; whether to split it depends on what it is responsible for.",
+      "subject": {
+        "file": "src/components/admin/ItAdminPortal.tsx"
+      },
+      "evidence": {
+        "reasons": [
+          "file"
+        ],
+        "loc": 2320,
+        "module": "src-components",
+        "threshold": {
+          "fileLines": 1500
+        }
+      },
+      "supportedFixes": [
+        "look for groups of functions that are used together and by the same callers; each group can become its own file",
+        "if the file is one cohesive unit (a generated-like table, one long algorithm), accept the finding with that reason"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/components/admin/ItAdminPortal.tsx"
+        ],
+        "sha256": "245f5a91757904b0481b7cc2235b60b630b909b5440e4f005e5a9e14652c49fb"
+      }
+    },
+    {
+      "id": "COUP-cf8e5a80e95a",
+      "code": "coupling/concentration",
+      "dimension": "coupling",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "src/components/crm/CrmWorkspace.tsx is 1696 lines long (threshold 1500). A file this size is hard to review and to find things in; whether to split it depends on what it is responsible for.",
+      "subject": {
+        "file": "src/components/crm/CrmWorkspace.tsx"
+      },
+      "evidence": {
+        "reasons": [
+          "file"
+        ],
+        "loc": 1696,
+        "module": "src-components",
+        "threshold": {
+          "fileLines": 1500
+        }
+      },
+      "supportedFixes": [
+        "look for groups of functions that are used together and by the same callers; each group can become its own file",
+        "if the file is one cohesive unit (a generated-like table, one long algorithm), accept the finding with that reason"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/components/crm/CrmWorkspace.tsx"
+        ],
+        "sha256": "6d8d9266b84aa50069eb6a9aa0614761150abec2ee515ef7d7623afc871fdbdd"
+      }
+    },
+    {
+      "id": "COUP-583cda131b29",
+      "code": "coupling/concentration",
+      "dimension": "coupling",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "src/context/AppContext.tsx is 2954 lines long (threshold 1500). A file this size is hard to review and to find things in; whether to split it depends on what it is responsible for.",
+      "subject": {
+        "file": "src/context/AppContext.tsx"
+      },
+      "evidence": {
+        "reasons": [
+          "file"
+        ],
+        "loc": 2954,
+        "module": "src-context",
+        "threshold": {
+          "fileLines": 1500
+        }
+      },
+      "supportedFixes": [
+        "look for groups of functions that are used together and by the same callers; each group can become its own file",
+        "if the file is one cohesive unit (a generated-like table, one long algorithm), accept the finding with that reason"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/context/AppContext.tsx"
+        ],
+        "sha256": "3376e8e0c120c1f1f0a8f4375080891c94f6c23911d08a7242bb7f3f361a1846"
+      }
+    },
+    {
+      "id": "COUP-34dc23aeccd8",
+      "code": "coupling/concentration",
+      "dimension": "coupling",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "src/components: it holds 64% of the analyzed source lines (15683 of 24671, in 21 files). This is a static fact about where the project is concentrated, not proof that the module should be split.",
+      "subject": {
+        "module": "src-components"
+      },
+      "evidence": {
+        "reasons": [
+          "size"
+        ],
+        "size": {
+          "loc": 15683,
+          "totalLoc": 24671,
+          "files": 21,
+          "share": 0.64
+        },
+        "threshold": {
+          "reachShare": 0.5,
+          "sizeShare": 0.4,
+          "minModules": 6
+        }
+      },
+      "supportedFixes": [
+        "list the reasons this module changes; parts that change for different reasons are candidates to separate",
+        "if this concentration is intended (a shared kernel, one cohesive responsibility), accept the finding with that reason"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/components/admin/ItAdminPortal.tsx",
+          "src/components/auth/LoginCard.tsx",
+          "src/components/bi/BiWorkspace.tsx",
+          "src/components/chat/CallOverlayModal.tsx",
+          "src/components/chat/ChatWorkspace.tsx",
+          "src/components/common/Avatar.tsx",
+          "src/components/common/FormattedContent.tsx",
+          "src/components/common/Modal.tsx",
+          "src/components/common/SmartAlertsModal.tsx",
+          "src/components/common/UserProfileModal.tsx",
+          "src/components/crm/CrmWorkspace.tsx",
+          "src/components/hrm/AttendanceCheckModal.tsx",
+          "src/components/hrm/HrmWorkspace.tsx",
+          "src/components/hrm/PayrollSection.tsx",
+          "src/components/layout/AppShell.tsx",
+          "src/components/nocode/NoCodeWorkspace.tsx",
+          "src/components/social/GroupsView.tsx",
+          "src/components/social/PostCard.tsx",
+          "src/components/social/PostComposer.tsx",
+          "src/components/social/SocialWorkspace.tsx",
+          "src/components/work/WorkWorkspace.tsx"
+        ],
+        "sha256": "9bede070e536e31f61462da66ab538208304b4c72f0e2221a79389e055c1d353"
+      }
+    },
+    {
+      "id": "COUP-0892417d878c",
+      "code": "coupling/concentration",
+      "dimension": "coupling",
+      "severity": "info",
+      "confidence": 1,
+      "message": "src/types: 6 of the other 11 modules depend on it directly or through other modules (55%). It depends on no other module, the usual shape of a shared kernel: keep it small and stable.",
+      "subject": {
+        "module": "src-types"
+      },
+      "evidence": {
+        "reasons": [
+          "reach"
+        ],
+        "reach": {
+          "dependents": 6,
+          "direct": 5,
+          "dependencies": 0,
+          "modules": 11,
+          "share": 0.55,
+          "sample": [
+            "src",
+            "src-components",
+            "src-context",
+            "src-data",
+            "src-hooks",
+            "src-utils"
+          ]
+        },
+        "threshold": {
+          "reachShare": 0.5,
+          "sizeShare": 0.4,
+          "minModules": 6
+        }
+      },
+      "supportedFixes": [
+        "keep what dependents use small and stable: every change to it has to be checked against all of them",
+        "check whether most dependents need everything in it; a part only one or two modules use can live next to them",
+        "if this concentration is intended (a shared kernel, one cohesive responsibility), accept the finding with that reason"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/types/index.ts"
+        ],
+        "sha256": "286783ef67fc46b85d4ad04f07ca982ef2b26e5fbdab2506c148622196e061e9"
+      }
+    },
+    {
+      "id": "COUP-9cba5b4e4de2",
+      "code": "coupling/internal-leak",
+      "dimension": "coupling",
+      "severity": "info",
+      "confidence": 1,
+      "message": "src/components has no entry file: 1 module imports 10 of its 21 files directly (10 imports).",
+      "subject": {
+        "module": "src-components"
+      },
+      "evidence": {
+        "entries": [],
+        "entrySource": "none",
+        "internalFiles": [
+          "src/components/admin/ItAdminPortal.tsx",
+          "src/components/auth/LoginCard.tsx",
+          "src/components/bi/BiWorkspace.tsx",
+          "src/components/chat/ChatWorkspace.tsx",
+          "src/components/crm/CrmWorkspace.tsx",
+          "src/components/hrm/HrmWorkspace.tsx",
+          "src/components/layout/AppShell.tsx",
+          "src/components/nocode/NoCodeWorkspace.tsx",
+          "src/components/social/SocialWorkspace.tsx",
+          "src/components/work/WorkWorkspace.tsx"
+        ],
+        "moduleFiles": 21,
+        "consumers": [
+          "src"
+        ],
+        "viaEntry": 0,
+        "totalImports": 10,
+        "files": [
+          "src/App.tsx"
+        ],
+        "imports": [
+          {
+            "file": "src/App.tsx",
+            "line": 3,
+            "to": "src/components/layout/AppShell.tsx"
+          },
+          {
+            "file": "src/App.tsx",
+            "line": 4,
+            "to": "src/components/auth/LoginCard.tsx"
+          },
+          {
+            "file": "src/App.tsx",
+            "line": 7,
+            "to": "src/components/social/SocialWorkspace.tsx",
+            "lazy": true
+          },
+          {
+            "file": "src/App.tsx",
+            "line": 10,
+            "to": "src/components/chat/ChatWorkspace.tsx",
+            "lazy": true
+          },
+          {
+            "file": "src/App.tsx",
+            "line": 12,
+            "to": "src/components/work/WorkWorkspace.tsx",
+            "lazy": true
+          },
+          {
+            "file": "src/App.tsx",
+            "line": 13,
+            "to": "src/components/hrm/HrmWorkspace.tsx",
+            "lazy": true
+          },
+          {
+            "file": "src/App.tsx",
+            "line": 14,
+            "to": "src/components/crm/CrmWorkspace.tsx",
+            "lazy": true
+          },
+          {
+            "file": "src/App.tsx",
+            "line": 15,
+            "to": "src/components/bi/BiWorkspace.tsx",
+            "lazy": true
+          },
+          {
+            "file": "src/App.tsx",
+            "line": 17,
+            "to": "src/components/nocode/NoCodeWorkspace.tsx",
+            "lazy": true
+          },
+          {
+            "file": "src/App.tsx",
+            "line": 20,
+            "to": "src/components/admin/ItAdminPortal.tsx",
+            "lazy": true
+          }
+        ],
+        "threshold": {
+          "minFiles": 3
+        }
+      },
+      "supportedFixes": [
+        "add an entry file to src/components that re-exports what other modules use, and import from it",
+        "if deep imports are the project convention, set rules.coupling.internalLeak.entries or ignore the rule in the analysis config"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/App.tsx",
+          "src/components/admin/ItAdminPortal.tsx",
+          "src/components/auth/LoginCard.tsx",
+          "src/components/bi/BiWorkspace.tsx",
+          "src/components/chat/ChatWorkspace.tsx",
+          "src/components/crm/CrmWorkspace.tsx",
+          "src/components/hrm/HrmWorkspace.tsx",
+          "src/components/layout/AppShell.tsx",
+          "src/components/nocode/NoCodeWorkspace.tsx",
+          "src/components/social/SocialWorkspace.tsx",
+          "src/components/work/WorkWorkspace.tsx"
+        ],
+        "sha256": "b8c89bbe8b26625588e5b21a0c9060960e3b51c64dc4ac1467c54208fead5c93"
+      }
+    },
+    {
+      "id": "COUP-b290c756353b",
+      "code": "coupling/internal-leak",
+      "dimension": "coupling",
+      "severity": "info",
+      "confidence": 1,
+      "message": "src/utils has no entry file: 4 modules import 8 of its 8 files directly (28 imports).",
+      "subject": {
+        "module": "src-utils"
+      },
+      "evidence": {
+        "entries": [],
+        "entrySource": "none",
+        "internalFiles": [
+          "src/utils/apiClient.ts",
+          "src/utils/callAudio.ts",
+          "src/utils/dateUtils.ts",
+          "src/utils/exportExcel.ts",
+          "src/utils/geolocation.ts",
+          "src/utils/payroll.ts",
+          "src/utils/pushNotifications.ts",
+          "src/utils/textSearch.ts"
+        ],
+        "moduleFiles": 8,
+        "consumers": [
+          "src",
+          "src-components",
+          "src-context",
+          "src-hooks"
+        ],
+        "viaEntry": 0,
+        "totalImports": 28,
+        "files": [
+          "src/components/admin/ItAdminPortal.tsx",
+          "src/components/auth/LoginCard.tsx",
+          "src/components/bi/BiWorkspace.tsx",
+          "src/components/chat/CallOverlayModal.tsx",
+          "src/components/chat/ChatWorkspace.tsx",
+          "src/components/crm/CrmWorkspace.tsx",
+          "src/components/hrm/AttendanceCheckModal.tsx",
+          "src/components/hrm/HrmWorkspace.tsx",
+          "src/components/hrm/PayrollSection.tsx",
+          "src/components/layout/AppShell.tsx",
+          "src/components/work/WorkWorkspace.tsx",
+          "src/context/AppContext.tsx",
+          "src/hooks/useCallMedia.ts",
+          "src/main.tsx"
+        ],
+        "imports": [
+          {
+            "file": "src/components/admin/ItAdminPortal.tsx",
+            "line": 39,
+            "to": "src/utils/apiClient.ts"
+          },
+          {
+            "file": "src/components/auth/LoginCard.tsx",
+            "line": 4,
+            "to": "src/utils/apiClient.ts"
+          },
+          {
+            "file": "src/components/bi/BiWorkspace.tsx",
+            "line": 20,
+            "to": "src/utils/exportExcel.ts"
+          },
+          {
+            "file": "src/components/chat/CallOverlayModal.tsx",
+            "line": 25,
+            "to": "src/utils/callAudio.ts"
+          },
+          {
+            "file": "src/components/chat/ChatWorkspace.tsx",
+            "line": 28,
+            "to": "src/utils/dateUtils.ts"
+          },
+          {
+            "file": "src/components/chat/ChatWorkspace.tsx",
+            "line": 29,
+            "to": "src/utils/textSearch.ts"
+          },
+          {
+            "file": "src/components/crm/CrmWorkspace.tsx",
+            "line": 33,
+            "to": "src/utils/exportExcel.ts"
+          },
+          {
+            "file": "src/components/hrm/AttendanceCheckModal.tsx",
+            "line": 14,
+            "to": "src/utils/dateUtils.ts"
+          },
+          {
+            "file": "src/components/hrm/AttendanceCheckModal.tsx",
+            "line": 15,
+            "to": "src/utils/payroll.ts"
+          },
+          {
+            "file": "src/components/hrm/HrmWorkspace.tsx",
+            "line": 29,
+            "to": "src/utils/dateUtils.ts"
+          },
+          {
+            "file": "src/components/hrm/HrmWorkspace.tsx",
+            "line": 30,
+            "to": "src/utils/exportExcel.ts"
+          },
+          {
+            "file": "src/components/hrm/HrmWorkspace.tsx",
+            "line": 31,
+            "to": "src/utils/geolocation.ts"
+          },
+          {
+            "file": "src/components/hrm/HrmWorkspace.tsx",
+            "line": 37,
+            "to": "src/utils/payroll.ts"
+          },
+          {
+            "file": "src/components/hrm/PayrollSection.tsx",
+            "line": 18,
+            "to": "src/utils/dateUtils.ts"
+          },
+          {
+            "file": "src/components/hrm/PayrollSection.tsx",
+            "line": 19,
+            "to": "src/utils/exportExcel.ts"
+          },
+          {
+            "file": "src/components/hrm/PayrollSection.tsx",
+            "line": 20,
+            "to": "src/utils/payroll.ts"
+          },
+          {
+            "file": "src/components/layout/AppShell.tsx",
+            "line": 28,
+            "to": "src/utils/pushNotifications.ts"
+          },
+          {
+            "file": "src/components/layout/AppShell.tsx",
+            "line": 34,
+            "to": "src/utils/textSearch.ts"
+          },
+          {
+            "file": "src/components/layout/AppShell.tsx",
+            "line": 35,
+            "to": "src/utils/dateUtils.ts"
+          },
+          {
+            "file": "src/components/work/WorkWorkspace.tsx",
+            "line": 21,
+            "to": "src/utils/exportExcel.ts"
+          },
+          {
+            "file": "src/context/AppContext.tsx",
+            "line": 66,
+            "to": "src/utils/apiClient.ts"
+          },
+          {
+            "file": "src/context/AppContext.tsx",
+            "line": 67,
+            "to": "src/utils/pushNotifications.ts"
+          },
+          {
+            "file": "src/context/AppContext.tsx",
+            "line": 68,
+            "to": "src/utils/callAudio.ts"
+          },
+          {
+            "file": "src/context/AppContext.tsx",
+            "line": 69,
+            "to": "src/utils/dateUtils.ts"
+          },
+          {
+            "file": "src/context/AppContext.tsx",
+            "line": 70,
+            "to": "src/utils/geolocation.ts"
+          },
+          {
+            "file": "src/hooks/useCallMedia.ts",
+            "line": 4,
+            "to": "src/utils/apiClient.ts"
+          },
+          {
+            "file": "src/hooks/useCallMedia.ts",
+            "line": 5,
+            "to": "src/utils/callAudio.ts"
+          },
+          {
+            "file": "src/main.tsx",
+            "line": 5,
+            "to": "src/utils/apiClient.ts"
+          }
+        ],
+        "threshold": {
+          "minFiles": 3
+        }
+      },
+      "supportedFixes": [
+        "add an entry file to src/utils that re-exports what other modules use, and import from it",
+        "if deep imports are the project convention, set rules.coupling.internalLeak.entries or ignore the rule in the analysis config"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/components/admin/ItAdminPortal.tsx",
+          "src/components/auth/LoginCard.tsx",
+          "src/components/bi/BiWorkspace.tsx",
+          "src/components/chat/CallOverlayModal.tsx",
+          "src/components/chat/ChatWorkspace.tsx",
+          "src/components/crm/CrmWorkspace.tsx",
+          "src/components/hrm/AttendanceCheckModal.tsx",
+          "src/components/hrm/HrmWorkspace.tsx",
+          "src/components/hrm/PayrollSection.tsx",
+          "src/components/layout/AppShell.tsx",
+          "src/components/work/WorkWorkspace.tsx",
+          "src/context/AppContext.tsx",
+          "src/hooks/useCallMedia.ts",
+          "src/main.tsx",
+          "src/utils/apiClient.ts",
+          "src/utils/callAudio.ts",
+          "src/utils/dateUtils.ts",
+          "src/utils/exportExcel.ts",
+          "src/utils/geolocation.ts",
+          "src/utils/payroll.ts",
+          "src/utils/pushNotifications.ts",
+          "src/utils/textSearch.ts"
+        ],
+        "sha256": "12eb3109c74ca904271c9c50428280865d27b59072f58be94fb710776d4f0d50"
+      }
+    }
+  ]
+}

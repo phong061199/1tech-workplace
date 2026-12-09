@@ -1,0 +1,26 @@
+{
+  "name": "1Tech Workplace — Quản trị Doanh nghiệp All-in-One",
+  "short_name": "1Tech",
+  "description": "Nền tảng Quản trị Tổng thể Doanh nghiệp: Mạng nội bộ ESN, 1Chat Gọi thoại & Video Call, 1Work, 1HRM, 1CRM",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F4F6F9",
+  "theme_color": "#0F172A",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

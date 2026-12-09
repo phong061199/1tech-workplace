@@ -1,0 +1,67 @@
+name: Build 1Office iOS IPA
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build-ios:
+    name: Build iOS Application (.ipa)
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout Source Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: 'npm'
+
+      - name: Install Node Dependencies
+        run: npm ci
+
+      - name: Build Web Application
+        run: npm run build
+
+      - name: Sync Capacitor iOS
+        run: npx cap sync ios
+
+      - name: Build iOS Application (Release)
+        run: |
+          cd ios/App
+          PROJECT_ARG="-project App.xcodeproj"
+          if [ -d "App.xcworkspace" ]; then
+            PROJECT_ARG="-workspace App.xcworkspace"
+          fi
+          xcodebuild clean build \
+            $PROJECT_ARG \
+            -scheme App \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath ./build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY=""
+
+      - name: Package Unsigned IPA
+        run: |
+          cd ios/App
+          mkdir -p build/Payload
+          cp -r build/DerivedData/Build/Products/Release-iphoneos/App.app build/Payload/
+          cd build
+          zip -qr9 1Office-Workplace-Release.ipa Payload
+          rm -rf Payload
+          ls -lh 1Office-Workplace-Release.ipa
+
+      - name: Upload iOS IPA Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: 1Office-Workplace-iOS-IPA
+          path: ios/App/build/1Office-Workplace-Release.ipa
+          retention-days: 14
+          if-no-files-found: error

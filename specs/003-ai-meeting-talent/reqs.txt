@@ -1,0 +1,13 @@
+# Baseline Yêu cầu đã khóa — Spec 003 (1AI Meeting & 1AI Talent)
+# Locked: 2026-12-07 | Q-01=Gemini/OpenAI Required | Q-02=Standalone Module | Q-03=Reviewable Action Items -> 1Work | Q-04=HR+Mgr & Onboard->1HRM Modal
+
+REQ-001 | 1AI Meeting | Module độc lập 'meeting' (1AI Meeting) trên menu chính; tạo/chỉnh sửa cuộc họp, Speech-to-Text tiếng Việt, Speaker Diarization, upload audio/tài liệu qua /api/upload.
+REQ-002 | 1AI Meeting | AI (Gemini/OpenAI server-side) phân tích transcript/audio sinh Tóm tắt điều hành, Quyết định chính và danh sách Action Items có thể sửa. Chặn rõ với AI_KEY_REQUIRED nếu chưa cấu hình API key.
+REQ-003 | 1AI Meeting -> 1Work | Giao Action Items đã chọn thành WorkTask thật trong 1Work gắn meetingId, chống tạo trùng, hiển thị trạng thái tiến độ/hoàn thành task ngay trong chi tiết cuộc họp.
+REQ-004 | 1AI Meeting | Dashboard phân tích chất lượng cuộc họp: số cuộc họp, thời lượng, số quyết định, tỷ lệ hoàn thành Action Items liên thông trực tiếp từ 1Work.
+REQ-005 | 1AI Talent | Tạo & quản lý Tin tuyển dụng (JD) lưu SQLite; nút Tạo JD bằng AI (Gemini/OpenAI) sinh mô tả, yêu cầu kỹ năng và quyền lợi chuẩn tiếng Việt.
+REQ-006 | 1AI Talent | Thêm ứng viên kèm CV upload thật qua /api/upload hoặc CV text; AI (Gemini/OpenAI) sàng lọc & chấm điểm % Match (0-100%), điểm mạnh, kỹ năng thiếu và xếp hạng ứng viên theo từng JD.
+REQ-007 | 1AI Talent | Quản lý lịch phỏng vấn, ghi chú phỏng vấn & AI tóm tắt phỏng vấn; nút Soạn Email AI (Mời phỏng vấn, Offer, Từ chối) cá nhân hóa theo ứng viên & vị trí.
+REQ-008 | 1AI Talent -> 1HRM | Thay hoàn toàn mockup tuyển dụng tĩnh bằng Pipeline Kanban dữ liệu SQLite 5 vòng (applied, interview, offer, onboarded, rejected); chuyển Onboarded mở modal xác nhận tạo nhân sự sang 1HRM (chống trùng email/mã NV) với quyền HR/Quản lý.
+REQ-009 | 1AI Talent | Dashboard Phân tích Tuyển dụng & Cảnh báo Rủi ro: phễu chuyển đổi, Time to Hire, Cost per Hire, hiệu quả nguồn tuyển dụng và cảnh báo tin quá hạn / ứng viên kẹt vòng.
+REQ-010 | Bảo mật, AI Config & Đồng bộ | Quản lý cấu hình Gemini/OpenAI Key bảo mật trên server trong /admin (/api/admin/ai-config & /test, không lộ raw key); lưu bền vững SQLite WAL + Granular Sync + SSE + Audit Log; dùng getLocalDateStr(), UI tiếng Việt Pastel responsive.

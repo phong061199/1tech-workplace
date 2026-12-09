@@ -1,0 +1,23 @@
+{
+  "exclude": [
+    "**/node_modules/**",
+    "**/dist/**",
+    "**/build/**",
+    "**/target/**/*.java",
+    "**/coverage/**",
+    "**/*.d.ts",
+    "**/venv/**",
+    "**/venv-*/**",
+    "**/.venv/**",
+    "**/site-packages/**",
+    "**/__pycache__/**",
+    "**/.pytest_cache/**",
+    "**/.git/**",
+    "**/_archive/**",
+    "**/android/app/src/main/assets/**",
+    "**/ios/App/App/public/**",
+    "**/floorplan/**",
+    "**/.archify/**",
+    "**/docs/**"
+  ]
+}
